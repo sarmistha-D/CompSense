@@ -1,0 +1,693 @@
+tweet_id,author_id,inbound,created_at,text,response_tweet_id,in_response_to_tweet_id,aspect,severity
+23078,AppleSupport,FALSE,Sun Nov 26 00:29:49 +0000 2017,@121027 This is not an expected nor does it sound normal. We can understand your view on this and would like to take a closer look. Can you let us know where this heat seems originate on the Mac? Send us a DM. https://t.co/GDrqU22YpT,23079,23080,,
+23079,121027,TRUE,Sun Nov 26 00:57:38 +0000 2017,"@AppleSupport Thank you for the prompt reply. I appreciate it, and have DM'd.",,23078,,
+23080,121027,TRUE,Sun Nov 26 00:19:10 +0000 2017,@AppleSupport My MacPro is burning up while in sleep mode. Reliably returning to a computer thats been overheating for hours. Who pays when something burns out on a super expensive machine due to a glitch?! #Apple #MacPro,23078,,Hardware,Disapproval
+23081,AppleSupport,FALSE,Sun Nov 26 00:29:49 +0000 2017,"@121028 That's great news! Thanks for keeping us updated. If you run into any other issues, please let us know. Have a great weekend.",,23082,,
+23082,121028,TRUE,Sun Nov 26 00:23:39 +0000 2017,@AppleSupport The problem has seemed to resolve itself. Thanks so much for replying. If I have any further problems I will message.,23081,23083,,
+23083,AppleSupport,FALSE,Sat Nov 25 02:15:28 +0000 2017,@121028 We definitely understand where you're coming from. Let's take a deeper look into this. Send us a DM and we'll get started. https://t.co/GDrqU22YpT,23082,23084,,
+23084,121028,TRUE,Sat Nov 25 02:00:08 +0000 2017,@AppleSupport I have tried it on different WiFi and cell data. It seems to not work. Then quite some time after I have tired to download it will pop up multiple times to allow it to download then later it downloads out of no where. So it’s strange.,23083,23085,Software,Disapproval
+23085,AppleSupport,FALSE,Fri Nov 24 18:32:00 +0000 2017,@121028 We know how important apps and app updates can be. We'd like to help. Does this happen when you're using Wi-Fi or cellular data? Is there another network you can try?,23084,23086,,
+23086,121028,TRUE,Fri Nov 24 18:20:42 +0000 2017,@AppleSupport I decided to download IOS 11. Now I can’t download anything from the App Store. Is this problem being fixed soon? I’ve tried all the options to make it work. #worstdecisionever,"23085,23087",,Software,Disapproval
+23088,AppleSupport,FALSE,Sun Nov 26 00:29:24 +0000 2017,@121029 Have you had a chance to connect to your charger? Please let us know in DM what happens when you do that. https://t.co/GDrqU22YpT,,23089,,
+23089,121029,TRUE,Sun Nov 26 00:15:40 +0000 2017,@AppleSupport It cuts on but only to the apple logo and then it turns off again and idk iOS 10,23088,23090,Software,Disapproval
+23090,AppleSupport,FALSE,Sun Nov 26 00:14:00 +0000 2017,"@121029 We're happy to help. When you say your iPhone crashed, could you please provide a few more details? Also, which software version are you using?",23089,23091,,
+23091,121029,TRUE,Sun Nov 26 00:04:59 +0000 2017,@115858 @AppleSupport my phone crashed for no reason. What you gonna do about it? I'm stressed and depressed right now. Thanks,23090,,Software,Blame
+23092,AppleSupport,FALSE,Sun Nov 26 00:28:00 +0000 2017,"@121030 Thanks for reaching out. We'd like to know more to help. Are you referring to the Podcast app, Music or a different app? Let us know and we'll take it from there.",23093,23094,,
+23093,121030,TRUE,Sun Nov 26 00:38:47 +0000 2017,@AppleSupport Apple Music.,23095,23092,,
+23095,AppleSupport,FALSE,Sun Nov 26 00:50:26 +0000 2017,"@121030 To be sure we provide accurate information, can you tell us which device you're using?","23096,23097",23093,,
+23096,121030,TRUE,Sun Nov 26 04:10:51 +0000 2017,@AppleSupport sent you a dm. Thanks,,23095,,
+23097,121030,TRUE,Sun Nov 26 06:36:19 +0000 2017,"@AppleSupport I am using an iPhone 6, latest iOS version.",,23095,,
+23094,121030,TRUE,Sun Nov 26 00:24:40 +0000 2017,Dear @115948 @AppleSupport what happened to ‘Play Next’?,23092,,,
+23098,AppleSupport,FALSE,Sun Nov 26 00:25:25 +0000 2017,@121031 Our iTunes Store team would be happy to look into this with you. Reach out to them here:  https://t.co/SDIe7UiyJN,23099,23100,,
+23099,121031,TRUE,Sun Nov 26 00:28:28 +0000 2017,@AppleSupport thank you.,,23098,,
+23100,121031,TRUE,Sun Nov 26 00:21:44 +0000 2017,"@AppleSupport, why do I keep getting charged over £20 for anything I buy from iTunes? Bought an album for £4.99 and got charged £20.67. Same thing happened a couple of weeks ago to. Why?! https://t.co/0fIDOKovNP",23098,,Service,Blame
+23101,AppleSupport,FALSE,Sun Nov 26 00:25:25 +0000 2017,"@121032 OK! Thank you for those details. So we can take a closer look, please let us know in DM if you have updates available for either app in the App Store. https://t.co/GDrqU22YpT",23102,23103,,
+23102,121032,TRUE,Sun Nov 26 01:34:19 +0000 2017,@AppleSupport The developper of Videoshop has been able to reproduce the bug and said it is a problem with iOS 11 and he can’t do anything about that problem. Sorry but... what is DM? (I’m sorry if it’s a stupid question),23104,23101,Software,No explicit reproach
+23104,AppleSupport,FALSE,Sun Nov 26 01:42:00 +0000 2017,@121032 No worries. DM refers to Direct Message. It's a space that'll provide more room for us to work. You can get there using this link: https://t.co/GDrqU22YpT,,23102,,
+23103,121032,TRUE,Sun Nov 26 00:18:03 +0000 2017,"@AppleSupport And by the way, since iOS 11, Minecraft doesn’t work if I’m on the wi-fi so I cannot play with my son anymore. I see the logo and a white screen forever. If I desactivate the wi-if, the game open normally.",23101,23105,Software,No explicit reproach
+23105,AppleSupport,FALSE,Sat Nov 25 22:29:00 +0000 2017,@121032 Is this iMovie for iOS or for the Mac?,"23103,23106",23107,,
+23107,121032,TRUE,Sat Nov 25 22:17:50 +0000 2017,"@AppleSupport All website. I can record with audio. The recording are playing well in Photos and the sound is ok. But when I import them in iMovie, the sound doesn’t follow. Only if I was in Safari when I made the screen recording",23105,23108,,
+23108,AppleSupport,FALSE,Sat Nov 25 19:19:38 +0000 2017,@121032 We're happy to help out. Can you tell us more about these issues? Thanks!,"23109,23110,23107",23111,,
+23111,121032,TRUE,Sat Nov 25 19:14:37 +0000 2017,@AppleSupport 11.1.2 and the bug with the sound when you record screen on website or try to edit in iMovie still there!,23108,,Software,Disapproval
+23112,AppleSupport,FALSE,Sun Nov 26 00:20:00 +0000 2017,@121033 You're welcome. We're here to help if you have questions in the future.,,23113,,
+23113,121033,TRUE,Sun Nov 26 00:15:42 +0000 2017,@AppleSupport Thanks for the direct link. I left a note.,23112,23114,,
+23114,AppleSupport,FALSE,Sat Nov 25 22:34:31 +0000 2017,"@121033 While we don't have a direct answer for you today, we’d encourage you to leave feedback at:
+https://t.co/9WSVjlVyvt",23113,23115,,
+23115,121033,TRUE,Sat Nov 25 22:27:28 +0000 2017,@AppleSupport Thanks! But it used to be so nice when I could limit the number of episodes downloaded but still have some pre-downloaded for flights n things. Is the setting coming back?,23114,23116,Software,Disapproval
+23116,AppleSupport,FALSE,Sat Nov 25 22:20:37 +0000 2017,"@121033 Thanks for the question. You can navigate to Settings &gt; Podcasts and set the download feature to manual. This will keep episodes from downloading until you are ready. Also, you can set it up to delete played episodes.",23115,23117,,
+23117,121033,TRUE,Sat Nov 25 22:05:54 +0000 2017,"@AppleSupport Hi, it looks like I can no longer set the Podcasts app to only keep two recent episodes, and now a bunch of my podcasts are piling up and eating up my storage. Am I missing something or is this setting gone forever?","23118,23116",,,
+23119,AppleSupport,FALSE,Wed Nov 22 16:26:53 +0000 2017,@121034 We know how important it is to have a phone that you can rely on. We'd love to work with you to see what we can do to get your phone up and running again. DM us the exact iOS version you are running. You can find this in Settings &gt; General &gt; About. https://t.co/GDrqU22YpT,,23120,,
+23120,121034,TRUE,Wed Nov 22 15:51:59 +0000 2017,@115858 I am so fuxking done with you and these dumb ass updates. I literally have to have this phone for another year and a half until it’s paid off and I can’t be on my phone for more than 5 minutes before it glitches and completely freezes    🖕🏼🖕🏼🖕🏼🖕🏼🖕🏼🖕🏼🖕🏼🖕🏼,23119,,Software,Blame
+23121,AppleSupport,FALSE,Sun Nov 26 00:19:00 +0000 2017,@121035 We are happy to help. Please DM us and we will continue from there. https://t.co/GDrqU22YpT,,23122,,
+23122,121035,TRUE,Sun Nov 26 00:13:57 +0000 2017,@AppleSupport you guys are terrible back in October you said you’d send me something so I could send in my AirPods for repair since they didn’t work when I bought them. You never sent them to me at fort sill. Thanks!,23121,,Service,Disapproval
+23123,AppleSupport,FALSE,Sun Nov 26 00:17:25 +0000 2017,"@121036 After attempting so many tries to enter the Restrictions passcode, your device will prompt you to wait an extended time before letting you try again.","23124,23125",23126,,
+23124,121036,TRUE,Sun Nov 26 07:29:01 +0000 2017,"@AppleSupport Even if I reset my iPhone X as new, AGAIN!!.. it’s still going to be the same with the issue cause I’ll have to restore my stuff on iTunes...",,23123,Software,Disapproval
+23125,121036,TRUE,Sun Nov 26 15:29:22 +0000 2017,"@AppleSupport Even if I reset my iPhone X as new, AGAIN!!.. it’s still going to be the same with the issue cause I’ll have to restore my stuff on iTunes...",,23123,,
+23126,121036,TRUE,Sun Nov 26 00:05:49 +0000 2017,@AppleSupport So how many attempts do I get and what happens if i Enter the wrong code???,23123,23127,,
+23127,121036,TRUE,Sat Nov 25 23:18:43 +0000 2017,@AppleSupport can I get any help on here?? Or is this not a support account at all?,"23128,23126",,,
+23129,AppleSupport,FALSE,Sun Nov 26 00:15:27 +0000 2017,@121037 We'd be happy to take a look into this with you. Could you please send us a DM so we can gather some information and get started? https://t.co/GDrqU22YpT,,23130,,
+23130,121037,TRUE,Sun Nov 26 00:10:18 +0000 2017,"Dear @115858, you’re really rude for ruining the battery life on our phones with that last update.",23129,,Hardware,Disapproval
+23131,AppleSupport,FALSE,Wed Nov 22 16:19:01 +0000 2017,"@121038 Thanks! There are a couple of different ways. In any app that has the sharing icon, Photos, for example, you can choose to share directly to Notes. 
+From the Notes app directly, you can tap the plus sign to bring up a photo sharing menu.",,23132,,
+23132,121038,TRUE,Wed Nov 22 15:13:16 +0000 2017,@AppleSupport iOS 11.1.2,23131,23133,,
+23133,AppleSupport,FALSE,Wed Nov 22 15:12:00 +0000 2017,"@121038 Sure thing! We are glad to help! Could you let us know which iOS version you are running? The process has changed a little, and we want to make sure we’re giving you the best direction. You can find this info at Settings &gt; General &gt; About.",23132,23134,,
+23134,121038,TRUE,Wed Nov 22 12:49:06 +0000 2017,"@AppleSupport Can you tell me how I can scan a document into notes, if I’ve already taken a picture of it, i.e. I want to use the image that’s already in my photo library. I can’t see a way to do this. Thanks!",23133,,Software,No explicit reproach
+23135,AppleSupport,FALSE,Wed Nov 22 16:18:30 +0000 2017,"@121039 Thanks for reaching out. You can still leave a group text if you're using iMessage. If any users are not using iMessage, you can then mute the notifications. This article explains in more detail: https://t.co/zdkcAVkpSV
+We're here if you have any questions.",23136,23137,,
+23136,121039,TRUE,Wed Nov 22 16:23:22 +0000 2017,@AppleSupport Is this only for the iPhone X because I have a friend where she was able to leave a Work group conversation using her iPhone and not everyone on the group chat has an Iphone.,23138,23135,,
+23138,AppleSupport,FALSE,Wed Nov 22 16:47:50 +0000 2017,"@121039 If you're using iOS 11, a group message including users not on iOS devices can be muted, but you won't have the option to leave the group.
+You're welcome to leave feedback about this feature here:  https://t.co/eTPVYVFyd8",23139,23136,,
+23139,121039,TRUE,Wed Nov 22 16:48:39 +0000 2017,@AppleSupport Thank you,23140,23138,,
+23140,AppleSupport,FALSE,Wed Nov 22 17:03:35 +0000 2017,@121039 You're most welcome. Enjoy your day!,,23139,,
+23137,121039,TRUE,Wed Nov 22 15:32:49 +0000 2017,come on @115858 you guys removed the option to leave a group conversation! ugh!! 🤦🏽‍♀️ please bring that option back ASAP  @AppleSupport  #ios1112 #iphoneX #overit,23135,,Software,Blame
+23141,AppleSupport,FALSE,Wed Nov 22 16:16:31 +0000 2017,"@121040 We'd like to take a closer look at this with you to figure out what's going on. Reach out to us via DM. When you do, be sure to confirm what type of device you're using, along with the specific version of iOS 11 that's currently installed. https://t.co/GDrqU22YpT",,23142,,
+23142,121040,TRUE,Wed Nov 22 15:38:20 +0000 2017,Hello @AppleSupport can you fix the keyboard bug in landscape mode? https://t.co/0rOjfDZJyx,23141,,Software,Blame
+25422,AppleSupport,FALSE,Sat Nov 18 13:45:00 +0000 2017,"@121503 We want you to be able to enjoy your iPhone X with your Bluetooth devices. We'll do all we can to help. To start, what iOS version is currently installed? Does this issue occur with any other Bluetooth devices that you connect to?",25423,25424,,
+25423,121503,TRUE,Sun Nov 19 19:54:28 +0000 2017,@AppleSupport 11.1.2. I haven't tried it yet with my little Bluetooth sound bar at home but will soon.,25425,25422,Software,Disapproval
+25425,AppleSupport,FALSE,Sun Nov 19 20:02:29 +0000 2017,"@121503 Thank you. Please let us know. If the issue is only with CarPlay, your firmware may need to be updated. Please visit us here: https://t.co/tqjOBvBgl0 for more information.",,25423,,
+25424,121503,TRUE,Sat Nov 18 04:49:44 +0000 2017,@applesupport Bluetooth connection iPhone X to Infiniti is terrible. Garbled and scratchy cutting in and out &gt;30% of time. Didn't happen W iPhone 6!!,25422,,Software,Disapproval
+26669,AppleSupport,FALSE,Wed Nov 08 23:34:00 +0000 2017,@121838 We'll be here should you need to reach out again for help as we understand wanting to enjoy your device. Have a good one.,,26670,,
+26670,121838,TRUE,Wed Nov 08 23:19:29 +0000 2017,@AppleSupport No thanks. I’d rather switch to Android than discuss this further.,26669,26671,Service,Disapproval
+26671,AppleSupport,FALSE,Wed Nov 08 23:17:53 +0000 2017,@121838 Let's continue within DM here: https://t.co/GDrqU22YpT,26670,26672,,
+26672,121838,TRUE,Wed Nov 08 23:02:47 +0000 2017,@AppleSupport Oh and would you look at that..... hope you can decipher what that says. It’s like reading hieroglyphics. 👏🏼,26671,26673,Software,Disapproval
+26673,AppleSupport,FALSE,Wed Nov 08 22:21:00 +0000 2017,@121838 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,"26672,26674",26675,,
+26675,121838,TRUE,Wed Nov 08 18:24:10 +0000 2017,Sooooooo is @115858 ever going to fix this annoying glitch for when I type the letter I️ it does that annoying box with the ? Thing! This is stupid. I️m just going to switch over to Android soon.,26673,,Software,Disapproval
+26676,AppleSupport,FALSE,Wed Nov 08 23:34:00 +0000 2017,@121839 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26677,,
+26677,121839,TRUE,Wed Nov 08 21:30:26 +0000 2017,@115858 please update your software I️ am tired of seeing I️ everytime I️ try to type,26676,,Software,Disapproval
+26678,AppleSupport,FALSE,Wed Nov 08 23:33:00 +0000 2017,@121840 We'd be happy to look into this with you. Could you please send us a DM so we can get started? https://t.co/GDrqU22YpT,,26679,,
+26679,121840,TRUE,Wed Nov 08 21:30:19 +0000 2017,WTF @115858 I️ put a text replacement for the letter “I “ and it keeps removing it 😡,26678,,Software,Blame
+26680,AppleSupport,FALSE,Wed Nov 08 23:33:00 +0000 2017,@121841 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26681,,
+26681,121841,TRUE,Wed Nov 08 21:32:23 +0000 2017,@AppleSupport tell me why the i keeps doing this stupid shit A with the boxed question mark make it stop,26680,,Software,Accusation
+26682,AppleSupport,FALSE,Wed Nov 08 23:32:29 +0000 2017,@121842 We'd be happy to look into this with you.  Feel free to DM us what country you're located in and we'll go from there: https://t.co/GDrqU22YpT,26683,26684,,
+26683,121842,TRUE,Wed Nov 08 23:39:24 +0000 2017,@AppleSupport When your senior tech blamed me for the problem because he can’t fix it or my password lead me to find help elsewhere. It is all over the web that this latest update has caused app update problems. Never again!,,26682,Software,Accusation
+26684,121842,TRUE,Wed Nov 08 23:15:21 +0000 2017,"@AppleSupport Teally upset, downloaded latest 11.0 update now apps will not work on iPhone or IPad. Tech support was worthless after 120 minutes tried to blame me!  Getting new phone and different notebook. This is outrageous!",26682,,,
+26685,AppleSupport,FALSE,Wed Nov 08 23:32:28 +0000 2017,@121843 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26686,,
+26686,121843,TRUE,Wed Nov 08 21:10:41 +0000 2017,Yo @115858 please fix this iOS glitch. I have no idea what my friends are trying to tell me and all of our group chats look crazy.,26685,,Software,No explicit reproach
+26687,AppleSupport,FALSE,Wed Nov 08 23:32:28 +0000 2017,@121844 Got it. Let’s complete the update to iOS 11.1. Here’s a link that will help: https://t.co/80YRnjDFDk,26688,26689,,
+26688,121844,TRUE,Wed Nov 08 23:33:01 +0000 2017,@AppleSupport Thank you will try now.,,26687,,
+26689,121844,TRUE,Wed Nov 08 23:22:23 +0000 2017,@AppleSupport 6s. 11.0.3.,26687,26690,,
+26690,AppleSupport,FALSE,Wed Nov 08 23:14:25 +0000 2017,"@121844 Thank you for reaching out. We want to help. To start, can you tell us which iPhone and iOS you’re using?",26689,26691,,
+26691,121844,TRUE,Wed Nov 08 20:16:09 +0000 2017,"@AppleSupport my iphone is still glitchy, keeps swapping screens when I try to type.",26690,,Software,Disapproval
+26692,AppleSupport,FALSE,Wed Nov 08 23:32:28 +0000 2017,@121845 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26693,,
+26693,121845,TRUE,Wed Nov 08 23:20:56 +0000 2017,You’ve gone to far @115858 I️ need to be able use I️ with this shit going on. I️ do not approve.,26692,,Software,Blame
+26694,AppleSupport,FALSE,Wed Nov 08 23:32:28 +0000 2017,@121846 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,26695,26696,,
+26695,121846,TRUE,Wed Nov 08 23:36:15 +0000 2017,@AppleSupport Gummie an IPhone X and we call it even,,26694,Service,Disapproval
+26696,121846,TRUE,Wed Nov 08 21:22:02 +0000 2017,Hey @115858 I️  think we need to have a talk #applebug #iphoneglitch https://t.co/VKS5P57WCv,26694,,,
+26697,AppleSupport,FALSE,Wed Nov 08 23:32:27 +0000 2017,@121847 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26698,,
+26698,121847,TRUE,Wed Nov 08 21:16:41 +0000 2017,"It’s an important letter, @115858. Fix it.",26697,,Software,Disapproval
+26699,AppleSupport,FALSE,Wed Nov 08 23:32:03 +0000 2017,@121848 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26700,,
+26700,121848,TRUE,Wed Nov 08 21:12:20 +0000 2017,Today would be a good day for @115858 to fix the “i” bug... I️,26699,,Software,Disapproval
+26701,AppleSupport,FALSE,Wed Nov 08 23:32:02 +0000 2017,@121849 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26702,,
+26702,121849,TRUE,Wed Nov 08 21:13:50 +0000 2017,@115858 what is wrong with my keyboard like? Lol I️,26701,,Software,Disapproval
+26703,AppleSupport,FALSE,Wed Nov 08 23:32:01 +0000 2017,@121850 Are you able to play other videos and music without issue?,26704,26705,,
+26704,121850,TRUE,Wed Nov 08 23:32:26 +0000 2017,@AppleSupport Yes it's just that one,26706,26703,,
+26706,AppleSupport,FALSE,Wed Nov 08 23:45:01 +0000 2017,"@121850 Was this purchased or was it content that was available for free? Also, was it downloaded to your device or did you stream it?","26707,26708",26704,,
+26707,121850,TRUE,Wed Nov 08 23:45:38 +0000 2017,@AppleSupport For free and downloaded onto the device I'm currently using,,26706,,
+26708,121850,TRUE,Wed Nov 08 23:46:07 +0000 2017,@AppleSupport Maybe it's the phone making problems? Maybe I should do the iOS updates?,26709,26706,Software,Disapproval
+26709,AppleSupport,FALSE,Wed Nov 08 23:56:13 +0000 2017,@121850 Which iOS version are you currently using? Let us know in a DM. https://t.co/GDrqU22YpT,,26708,,
+26705,121850,TRUE,Wed Nov 08 23:18:24 +0000 2017,"@AppleSupport Yes thank you! So I downloaded ""Harry Styles: Behind the Album/ Behind the Music Video"" in May. And now suddenly I just can't watch it",26703,26710,,
+26710,AppleSupport,FALSE,Wed Nov 08 23:17:01 +0000 2017,"@121850 We're here to help in any way we can. Since we offer support in English, could you let us know what the message says?","26705,26711,26712,26713",26714,,
+26714,121850,TRUE,Wed Nov 08 22:57:48 +0000 2017,@115948 @AppleSupport help? https://t.co/jq11xG12w0,26710,,,
+26715,AppleSupport,FALSE,Wed Nov 08 23:32:01 +0000 2017,"@121851 We appreciate that. We did receive your DM, so check for a response there shortly. https://t.co/GDrqU22YpT",,26716,,
+26716,121851,TRUE,Wed Nov 08 23:20:35 +0000 2017,@AppleSupport I hit up your DMs,26715,26717,,
+26717,AppleSupport,FALSE,Wed Nov 08 22:52:54 +0000 2017,@121851 Are you currently in an Apple Store? Let's meet up in DM to discuss our options.,26716,26718,,
+26718,121851,TRUE,Wed Nov 08 22:37:18 +0000 2017,Hey @115858 is this covered under warrantee? Gonna take 40 minutes for a tech to see it at the AppleStore near me. https://t.co/ttBsLJJbQa,26717,,,
+26719,AppleSupport,FALSE,Wed Nov 08 23:32:00 +0000 2017,@121852 We'd like to help out. DM us and we'll go from there. https://t.co/GDrqU22YpT,,26720,,
+26720,121852,TRUE,Wed Nov 08 21:07:27 +0000 2017,"@115858 the glitch problem happens with the letters O, U, and K too 🤔 https://t.co/0LsQuPwc5c",26719,,Software,Disapproval
+26721,AppleSupport,FALSE,Wed Nov 08 23:32:00 +0000 2017,@121853 Here’s what you can do to work around the issue until it’s fixed in a future software update: https://t.co/xXaXeeSRt9,,26722,,
+26722,121853,TRUE,Wed Nov 08 21:14:47 +0000 2017,@AppleSupport i would rather be called a peasant than use a phone that glitches out when “I️” type the letter “I️” figure your shit out.,26721,,Software,Disapproval
+27503,AppleSupport,FALSE,Wed Nov 22 17:13:30 +0000 2017,"@122018 Thanks so much for letting us know. Since it's been isolated to a Wi-Fi issue, we want to rule out Wi-Fi connection settings and software on the device itself. Please meet with us in DM so we can continue to work together. https://t.co/GDrqU22YpT",,27504,,
+27504,122018,TRUE,Wed Nov 22 16:55:50 +0000 2017,@AppleSupport Yes i am able to update them using cellular data. And yes i update all of them at once,27503,27505,,
+27505,AppleSupport,FALSE,Wed Nov 22 15:43:36 +0000 2017,"@122018 We understand how important it is to keep your apps up to date. So we're clear, are you trying to update all or one at a time? Are you able to update using cellular data?",27504,27506,,
+27506,122018,TRUE,Wed Nov 22 14:28:12 +0000 2017,"@AppleSupport I am using iOs 11.1.2 in my iphone 6s.. as soon as put the apps in update, they get pending to get updated and later on failureof update notice pops up",27505,27507,Software,Disapproval
+27507,AppleSupport,FALSE,Wed Nov 22 13:53:57 +0000 2017,"@122018 Thanks for reaching out to us about this issue. We want your device to work for you and we'll be happy to help out. To get started, can you tell us which device and OS version you're having this problem with? Also, what happens when you try to update?",27506,27508,,
+27508,122018,TRUE,Wed Nov 22 06:05:21 +0000 2017,Unable to update apps when connected to WiFi. @AppleSupport,27507,,,
+27509,AppleSupport,FALSE,Wed Nov 22 17:13:00 +0000 2017,"@122019 We want to do all we can to get your iMessage working on your new iPhone 8. Please let us know in DM, what iOS software is currently installed on the device, along with the exact error message you're seeing. We'll be happy to help from there. https://t.co/GDrqU22YpT",27510,27511,Software,No explicit reproach
+27510,122019,TRUE,Wed Nov 22 17:51:14 +0000 2017,"@AppleSupport Latest version of iOS. 
+It says a error occurred during activation. Turned phone off and on. Nothing. New phone just set it this evening",27512,27509,,
+27512,AppleSupport,FALSE,Wed Nov 22 18:17:00 +0000 2017,@122019 We received your DM and have responded there.,,27510,,
+27511,122019,TRUE,Wed Nov 22 16:59:39 +0000 2017,@AppleSupport please tell why my new iPhone 8 keeps telling me that iMessage is waiting for activation,27509,,Software,Disapproval
+29546,AppleSupport,FALSE,Wed Nov 22 17:46:01 +0000 2017,@122490 We are happy to hear all is working as expected again. Enjoy the rest of your day.,,29547,,
+29547,122490,TRUE,Wed Nov 22 17:31:36 +0000 2017,@AppleSupport I GOT IT TO WORK thanks to chatting w/a tech who had another one call and help me out! Thanks so much!! xxoo,29546,29548,,
+29548,AppleSupport,FALSE,Wed Nov 22 17:06:27 +0000 2017,"@122490 You mentioned the Bluetooth icon shows as not available sometimes. Is the Bluetooth icon grayed out at the top? When this occurs, are you able to toggle Bluetooth on and off via System Preferences? Let's dig into this deeper over DM: https://t.co/GDrqU22YpT",29547,29549,,
+29549,122490,TRUE,Wed Nov 22 16:45:43 +0000 2017,"@AppleSupport Sometimes they're connected, sometimes they're not. Sometimes it even says bluetooth not available in the bar on top yet one will be connected!? Started after I updated.",29548,29550,Software,No explicit reproach
+29550,AppleSupport,FALSE,Wed Nov 22 16:16:31 +0000 2017,"@122490 We know how essential Bluetooth is to using wireless devices. We'll be happy to work with you to get to the bottom of this. To confirm, you updated to macOS 10.13.1, correct? Have you tried unpairing and repairing your Bluetooth devices?","29551,29549,29552",29553,,
+29553,122490,TRUE,Wed Nov 22 15:33:17 +0000 2017,Since the newest update my MAC won't stay connected to my mouse &amp; kb (bluetooth). Help @AppleSupport !?!,29550,,Hardware,Disapproval
+29554,AppleSupport,FALSE,Wed Nov 22 17:46:00 +0000 2017,"@122491 We understand how important your iPhone is, and we're here to help. Send us a DM, and we'll take a closer look at your device together there. https://t.co/GDrqU22YpT","29555,29556,29557",29558,,
+29555,122491,TRUE,Wed Nov 22 18:18:11 +0000 2017,@AppleSupport And this is my textbook and one on top is Airbnb https://t.co/Uxd9ZGKAG7,29559,29554,,
+29559,AppleSupport,FALSE,Wed Nov 22 18:38:00 +0000 2017,"@122491 Thank you for showing us those screenshots. Which version of iOS 11 do you have on your iPhone right now? You can check at: Settings &gt; General &gt; About
+
+Does the logo return to normal after the app loads? Does this happen with all apps?","29560,29561",29555,,
+29560,122491,TRUE,Wed Nov 22 18:43:41 +0000 2017,@AppleSupport Other wired thing before I update I had 6 gig available and after I have 10 more. I don’t know why,29562,29559,Software,Disapproval
+29562,AppleSupport,FALSE,Wed Nov 22 19:01:00 +0000 2017,@122491 Did this just happen when you updated to iOS 11.1.2 or did you notice it with a previous iOS update? Did the slowness start with this update or a previous update? Let us know in DM. We'll continue there. https://t.co/GDrqU22YpT,,29560,,
+29561,122491,TRUE,Wed Nov 22 18:42:28 +0000 2017,"@AppleSupport I have the 11.1.2 it happened to all apps and it becomes normal after a delay, just like the text. It even slow down the typing. I see the lettre appear after I type and sometimes bumps Into each other’s https://t.co/HChDZZ6ZBd",,29559,Software,Disapproval
+29556,122491,TRUE,Wed Nov 22 18:17:37 +0000 2017,@AppleSupport This is supposed to be Lyft https://t.co/07525dvCEZ,,29554,,
+29557,122491,TRUE,Wed Nov 22 18:17:14 +0000 2017,@AppleSupport Here are the screenshots of how all the apps delayed to open by all of them have a squeezed logo. Then the blank screen is my textbook that show blank for 15 sec before upload. I have some 20 gig empty space I have iPhone 6 and all these issues showed up after I did the 11 https://t.co/0Y1CqxJQmU,,29554,,
+29558,122491,TRUE,Wed Nov 22 17:28:42 +0000 2017,@AppleSupport your new iOS slowdown my phone and delayed everything. @116333 you should know by now that some folks works with their phone and you can messe up people work. Test the damn thing before lunch it. Or come up with a big warning “it slow down 6.7,29554,,Software,Accusation
+31406,AppleSupport,FALSE,Wed Nov 01 12:29:00 +0000 2017,@122925 Let's look in to this issue together. Which iOS version is installed? You can find that from Settings &gt; General &gt; About.,31407,31408,,
+31407,122925,TRUE,Wed Nov 01 14:53:23 +0000 2017,@AppleSupport 11.1,31409,31406,,
+31409,AppleSupport,FALSE,Wed Nov 01 15:29:00 +0000 2017,"@122925 Perfect, thanks. Let's go to Settings&gt; Reset&gt; Reset keyboard dictionary to remove any unwanted corrections. Then restart.",31410,31407,,
+31410,122925,TRUE,Wed Nov 01 17:49:24 +0000 2017,@AppleSupport That worked. Thank you.,31411,31409,,
+31411,AppleSupport,FALSE,Wed Nov 01 18:13:30 +0000 2017,@122925 You're very welcome. Please let us know if there's anything else we can do for you.,31412,31410,,
+31412,122925,TRUE,Thu Nov 02 15:57:35 +0000 2017,@AppleSupport It’s still happening,31413,31411,Software,No explicit reproach
+31413,AppleSupport,FALSE,Thu Nov 02 17:38:00 +0000 2017,@122925 Let's continue to work together on this issue. Send us a DM. https://t.co/GDrqU22YpT,,31412,,
+31408,122925,TRUE,Wed Nov 01 03:42:17 +0000 2017,@AppleSupport the I️ keeps autocorrecting to a strange symbol,"31414,31406",,Software,Disapproval
+31418,AppleSupport,FALSE,Wed Nov 01 12:28:28 +0000 2017,@122928 We'd be happy to help. Let's move over to DM. Let us know your iOS version. https://t.co/GDrqU22YpT,,31419,,
+31419,122928,TRUE,Wed Nov 01 03:48:54 +0000 2017,#iphoneissues @AppleSupport why is my phone recognizing capital i as an emoji? This is annoying. i can’t write professional emails for work https://t.co/BrCygZdzD6,"31420,31418",,Software,Disapproval
+31421,AppleSupport,FALSE,Wed Nov 01 12:27:32 +0000 2017,@122929 That is not the experience we want you to have. Which iPhone model do you have? Let us know in DM. https://t.co/GDrqU22YpT,,31422,,
+31422,122929,TRUE,Wed Nov 01 03:44:45 +0000 2017,"Bro I have never seen my phone crash so much 😒, it’s pissing me off , fuck IOS 11 @115858",31421,,Software,Blame
+31423,AppleSupport,FALSE,Wed Nov 01 12:26:00 +0000 2017,@122930 We're here to help. Let's take this to DM so we can better assist you. https://t.co/GDrqU22YpT,,31424,,
+31424,122930,TRUE,Wed Nov 01 03:46:31 +0000 2017,@AppleSupport  @115858 would be nice if you guys fixed your stuff so I can type I normally instead of I️ popping up every time..,31423,,Software,Blame
+31425,AppleSupport,FALSE,Wed Nov 01 12:25:29 +0000 2017,@122931 We can help. Which version of iOS are you currently running?,31426,31427,,
+31426,122931,TRUE,Wed Nov 01 12:36:09 +0000 2017,@AppleSupport iOS11 I’ve tried resetting the keyboard it didn’t work.,31428,31425,Software,Disapproval
+31428,AppleSupport,FALSE,Wed Nov 01 15:33:08 +0000 2017,@122931 Join us in DM and send us a screenshot of Settings &gt; General &gt; About. https://t.co/GDrqU22YpT,,31426,,
+31427,122931,TRUE,Wed Nov 01 02:05:41 +0000 2017,Is anyone else ‘I’ turning into a question mark when they type? I️ have a i on my emoji keyboard too? https://t.co/QEA49tNcmv,31425,,Software,Disapproval
+31429,AppleSupport,FALSE,Wed Nov 01 12:24:33 +0000 2017,@122932 We'd like to help. Which software version are you using on your iPhone?,"31430,31431",31432,,
+31430,122932,TRUE,Wed Nov 01 13:08:45 +0000 2017,@AppleSupport Jk clearly it does,,31429,,
+31431,122932,TRUE,Wed Nov 01 13:08:37 +0000 2017,@AppleSupport 11.1 and now it still has the auto corrected A and ? In the box but it doesn’t do it when I️ type I️ and press space,,31429,Software,No explicit reproach
+31432,122932,TRUE,Wed Nov 01 03:28:51 +0000 2017,Hey @AppleSupport my keyboard is going haywire when I️ type I️ #help https://t.co/v7Tfc47sgK,"31429,31433",,,
+31434,AppleSupport,FALSE,Wed Nov 01 12:24:33 +0000 2017,@122933 Hello. Our Sales Support team will be happy to assist you with this issue here: https://t.co/RmFSlCBcIE,31435,31436,,
+31435,122933,TRUE,Wed Nov 01 21:06:36 +0000 2017,"@AppleSupport Just used your ""chat"" portion on help, it won't let me chat with anyone. My apple ID has been very buggy",31437,31434,Software,Blame
+31437,AppleSupport,FALSE,Wed Nov 01 21:53:00 +0000 2017,"@122933 You can follow the steps listed in ""Cancel Order"" section to have this canceled: https://t.co/jr7MZtpSNY",31438,31435,,
+31438,122933,TRUE,Wed Nov 01 22:03:09 +0000 2017,"@AppleSupport Yes, same thing. Its not working. I'm trying on both my account and as a guest. It says both times that I do not have access.",31439,31437,Software,Disapproval
+31439,AppleSupport,FALSE,Wed Nov 01 22:40:31 +0000 2017,"@122933 Meet us in DM with your location (country), please. https://t.co/GDrqU22YpT",,31438,,
+31436,122933,TRUE,Wed Nov 01 03:44:55 +0000 2017,"@115858 trying to cancel an online order, each time I login i'm told I don't have access to the order.",31434,,,
+31440,AppleSupport,FALSE,Wed Nov 01 12:24:00 +0000 2017,"@122934 Thank you for reaching out to us. For help with this, please contact our Apple TV experts here: https://t.co/IBIY3vMgPj",,31441,,
+31441,122934,TRUE,Wed Nov 01 03:19:47 +0000 2017,@AppleSupport can you tell me why my Apple tv4 with screen saver set to never update will suddenly have new a “video” in the aerial views?,"31442,31440",,Software,No explicit reproach
+31443,AppleSupport,FALSE,Wed Nov 01 12:22:31 +0000 2017,"@122935 While this is expected to send reminders, you can leave us feedback about that here:  https://t.co/eTPVYVFyd8",,31444,,
+31444,122935,TRUE,Wed Nov 01 03:17:31 +0000 2017,"Hey @AppleSupport I think my phone has dementia. No matter how many times I tell it not to update, it keeps asking.","31445,31443",,Software,Disapproval
+31446,AppleSupport,FALSE,Wed Nov 01 12:21:56 +0000 2017,@122936 We want to take a look at this with you. Reach out to us in DM with more information. https://t.co/GDrqU22YpT,,31447,,
+31447,122936,TRUE,Wed Nov 01 03:44:01 +0000 2017,"Hey @AppleSupport So it’s been like this for a while, from 10.13 to 10.13.1, even under the Technology Preview version, any idea? https://t.co/HEAH6jsNi3",31446,,Software,No explicit reproach
+31448,AppleSupport,FALSE,Wed Nov 01 12:21:00 +0000 2017,"@122937 We'll be happy to help out. To clarify, did October record calorie burning accurately or is this a new issue for November?",31449,31450,,
+31449,122937,TRUE,Wed Nov 01 17:11:35 +0000 2017,@AppleSupport October challenge was fine. November challenge went weird after update,31451,31448,,
+31451,AppleSupport,FALSE,Wed Nov 01 17:52:00 +0000 2017,@122937 Which iPhone model do you have and what's the exact iOS version installed? Any steps tried so far? https://t.co/GDrqU22YpT,,31449,,
+31450,122937,TRUE,Wed Nov 01 03:25:11 +0000 2017,#AppleWatch #os4.1 has a glitch. November Challenge show I’ve burnt a lot of calories in just 14.5 hrs @AppleSupport https://t.co/q30Qxagb7e,31448,,Software,Disapproval
+31452,AppleSupport,FALSE,Wed Nov 01 12:20:00 +0000 2017,"@122938 Hey, we'd love to help with your AssistiveTouch. Let's try a standard restart, here's how: https://t.co/OWRDHWSt4h","31453,31454",31455,,
+31453,122938,TRUE,Wed Nov 01 12:33:54 +0000 2017,@AppleSupport  https://t.co/6eW6USYdGS,,31452,,
+31454,122938,TRUE,Wed Nov 01 12:32:08 +0000 2017,"@AppleSupport Thanks! I guess I know the reason why.Wherever u put the assistive touch up,down,middle &amp; when pressed is also where the control center is.",31456,31452,,
+31456,AppleSupport,FALSE,Wed Nov 01 15:40:32 +0000 2017,@122938 That is expected for Assitive Touch. The following article provides more information. https://t.co/v2idjufVri https://t.co/GDrqU22YpT,,31454,,
+31455,122938,TRUE,Wed Nov 01 03:22:21 +0000 2017,"Hi @AppleSupport after upgrading to iOS 11.1 this control center dunno where to stay - up, middle and down.  Now in the upper section. ios11 https://t.co/pK9efWapng",31452,,Software,Disapproval
+31457,AppleSupport,FALSE,Wed Nov 01 12:20:00 +0000 2017,@122939 Hi there. We'd be happy to help. Can you tell us what you mean by new question mark?,"31458,31459",31460,,
+31458,122939,TRUE,Wed Nov 01 16:09:10 +0000 2017,@AppleSupport I️ is currently being autocorrected I️,31461,31457,,
+31461,122939,TRUE,Wed Nov 01 16:09:25 +0000 2017,@AppleSupport Literally I️**,,31458,,
+31459,122939,TRUE,Wed Nov 01 16:15:09 +0000 2017,@AppleSupport I is being autocorrected to I️,,31457,,
+31460,122939,TRUE,Wed Nov 01 03:39:36 +0000 2017,Yo @115858 what’s this new questions mark in my predictive text? I’m assuming it has smtg to do with that bum ass update,31457,,Software,Blame
+31462,AppleSupport,FALSE,Wed Nov 01 12:18:54 +0000 2017,@122940 iOS 11.1 has just been released. Let's try updating to that and we'll see how things are. Here's how: https://t.co/80YRnjDFDk,31463,31464,,
+31463,122940,TRUE,Wed Nov 01 12:19:47 +0000 2017,"@AppleSupport Ok,I’ll give it a try",31465,31462,,
+31465,AppleSupport,FALSE,Wed Nov 01 15:30:01 +0000 2017,@122940 We look forward to getting an update from you in the near future.,31466,31463,,
+31466,122940,TRUE,Thu Nov 02 10:20:54 +0000 2017,"@AppleSupport Update to latest version,did the restart thing but still no vibrate at all when notifications coming",31467,31465,Software,No explicit reproach
+31467,AppleSupport,FALSE,Thu Nov 02 14:42:00 +0000 2017,@122940 Let's look into this some more. Send us a DM and let us know anything else you have tried as well as the country you're in. https://t.co/GDrqU22YpT,31468,31466,,
+31468,122940,TRUE,Thu Nov 02 14:44:18 +0000 2017,@AppleSupport Ok 👌🏻,,31467,,
+31464,122940,TRUE,Wed Nov 01 03:21:41 +0000 2017,"Hi @AppleSupport my iPhone vibration not working after update iOS 11.0.3,mine is iPhone 6S",31462,,Software,Disapproval
+31469,AppleSupport,FALSE,Wed Nov 01 12:18:27 +0000 2017,@122941 We offer support via Twitter in English. Contact us for help in your preferred language here: https://t.co/IBIY3vMgPj,,31470,,
+31470,122941,TRUE,Wed Nov 01 03:38:04 +0000 2017,"28 min Benutzung, 42 min Standby: 10% Akku verbraucht. Mit iOS 11.1 hat sich nichts getan, eher noch schlimmer geworden @AppleSupport","31471,31469,31472",,,
+31473,AppleSupport,FALSE,Wed Nov 01 12:17:01 +0000 2017,@122942 We can help. Here's a great article to clarify more about Wi-Fi &amp; Bluetooth in the Control Center: https://t.co/vzVz37YMv0,,31474,,
+31474,122942,TRUE,Wed Nov 01 03:20:41 +0000 2017,"Ios 11.1 &amp; I can’t even turn off the wifi &amp; bluetooth from the control center!!
+
+@115858 @AppleSupport",31473,,Software,Disapproval
+31475,AppleSupport,FALSE,Wed Nov 01 12:16:34 +0000 2017,@122943 We've gotten your DM and will continue working with you there.,,31476,,
+31476,122943,TRUE,Wed Nov 01 03:25:47 +0000 2017,@115858 HELP how can I fix this problem immediately ? #Apple #iOS11 @AppleSupport,31475,31477,,
+31477,122943,TRUE,Wed Nov 01 03:25:06 +0000 2017,updated to iOS 11.1 now I can’t access my phone bc after I log into @115858 ID &amp; update iCloud settings it sends me back to the Hello screen,31476,,Software,Blame
+31478,AppleSupport,FALSE,Wed Nov 01 12:15:32 +0000 2017,@122944 We'll do all we can to help out. Please DM us more about what's going on. https://t.co/GDrqU22YpT,,31479,,
+31479,122944,TRUE,Wed Nov 01 03:16:08 +0000 2017,@AppleSupport pls help,31478,31480,,
+31480,122944,TRUE,Wed Nov 01 03:14:13 +0000 2017,Is constantly rebooting to this screen Apple’s strat to get me to buy a new MBP? Because it’s working. https://t.co/wkRm6cCPaD,31479,,Software,Disapproval
+31481,AppleSupport,FALSE,Wed Nov 01 12:15:00 +0000 2017,@122945 We're happy to help you with that. DM us the country you are located in so we can better assist you:,,31482,,
+31482,122945,TRUE,Wed Nov 01 03:13:57 +0000 2017,@AppleSupport Help!! I need to update the payment method for my iPhone X pre-order. It won’t let me do it online,31481,,Software,Disapproval
+31483,AppleSupport,FALSE,Wed Nov 01 12:15:00 +0000 2017,@122946 Update improvements can resolve lots of issues. Learn more about iOS 11.1 here for specifics: https://t.co/iwrxY4BcIv,31484,31485,,
+31484,122946,TRUE,Wed Nov 01 12:17:26 +0000 2017,@AppleSupport But this does not solve the battery. When will they provide an update that resolves battery consumption?,31486,31483,Hardware,Disapproval
+31486,AppleSupport,FALSE,Wed Nov 01 15:33:08 +0000 2017,"@122946 If you are still experiencing issues with battery life, send us a DM. Let us know if there are any app updates available. https://t.co/GDrqU22YpT",31487,31484,,
+31487,122946,TRUE,Wed Nov 01 20:12:47 +0000 2017,@AppleSupport Sent 🤘🏻,,31486,,
+31485,122946,TRUE,Wed Nov 01 03:14:52 +0000 2017,Hey @115858 and @AppleSupport does this improve iOS11's excessive battery consumption? #iOS11 #ios #apple #battery https://t.co/EkBBoM6K2u,"31488,31483",,Hardware,Disapproval
+31489,AppleSupport,FALSE,Wed Nov 01 12:14:25 +0000 2017,"@122947 We know how important your iPhone is. Tell us, are you turning Wi-Fi off from the Control Center or from Settings &gt; Wi-Fi?",31490,31491,,
+31490,122947,TRUE,Wed Nov 01 15:14:24 +0000 2017,@AppleSupport I’m turning it off from the control center I believe,31492,31489,,
+31492,AppleSupport,FALSE,Wed Nov 01 15:45:00 +0000 2017,@122947 OK! Take a look here for the way Wi-Fi functions in the Control Center of iOS 11:  https://t.co/G7BHuQnDS6,,31490,,
+31491,122947,TRUE,Wed Nov 01 03:24:53 +0000 2017,@115858 need a update for iOS 11 where the WiFi doesn’t turn itself on ALL THE TIME- Tia,31489,,Software,No explicit reproach
+31859,AppleSupport,FALSE,Wed Nov 01 12:43:00 +0000 2017,@123035 We'd want to get you in touch with our iTunes Store support here: https://t.co/SDIe7UiyJN,,31860,,
+31860,123035,TRUE,Wed Nov 01 05:03:13 +0000 2017,@AppleSupport hey this is the 2nd time I've seen a random $15 charge to my account from itunes on my card and I haven't gotten anything,31859,,Service,Blame
+31861,AppleSupport,FALSE,Wed Nov 01 12:43:00 +0000 2017,@123036 We'd like to help. Are you able to log into https://t.co/9bUADNIlYp successfully? Let us know in DM. https://t.co/GDrqU22YpT,,31862,,
+31862,123036,TRUE,Wed Nov 01 03:42:12 +0000 2017,"@AppleSupport Why can't I log into my icloud on my Iphone 7 plus?  My phone updated, logged me out of everything and won't take new pw.",31861,,Software,Blame
+31863,AppleSupport,FALSE,Wed Nov 01 12:42:27 +0000 2017,@123037 We want to get you in the right place for help. Use this link to connect to our Pages experts: https://t.co/IBIY3vMgPj,,31864,,
+31864,123037,TRUE,Wed Nov 01 03:52:01 +0000 2017,"Why oh why make @45572 on iOS harder to use. Can’t change title of an open doc! WTF, BAD, BAD @115858",31863,,Software,Blame
+31865,AppleSupport,FALSE,Wed Nov 01 12:42:27 +0000 2017,"@123038 We want your iPhone to be working as expected. Send us a DM with more details, and we'll start there. https://t.co/GDrqU22YpT",,31866,,
+31866,123038,TRUE,Wed Nov 01 05:11:17 +0000 2017,"@115858 since we have update our phone we are facing many problem ringer is not working,network issue, phone hang problem. Poor update",31865,,Software,Disapproval
+31867,AppleSupport,FALSE,Wed Nov 01 12:41:55 +0000 2017,"@123039 We've received your DM, and we'll continue working with you there. https://t.co/GDrqU22YpT",31868,31869,,
+31868,123039,TRUE,Wed Nov 01 13:04:21 +0000 2017,@AppleSupport Please do as fast as u can I am so disturb,,31867,,
+31869,123039,TRUE,Wed Nov 01 04:30:01 +0000 2017,@AppleSupport Battery draining in recent updates of iOS 11.1 on my iPhone 6s. Why please fix it as soon as possible,31867,,Software,Disapproval
+31870,AppleSupport,FALSE,Wed Nov 01 12:41:00 +0000 2017,@123040 We're here to help. Let's take this to DM so we can better assist you. https://t.co/GDrqU22YpT,,31871,,
+31871,123040,TRUE,Wed Nov 01 04:22:58 +0000 2017,@AppleSupport please do something about iOS 11's battery drain issue. I literally have my iPhone 6 plugged in and it's still losing power.,31870,,Hardware,Disapproval
+31872,AppleSupport,FALSE,Wed Nov 01 12:40:56 +0000 2017,@123041 Are these contacts on the iCloud website? Check here from a computer and let us know: https://t.co/tmRhWEkIq4,,31873,,
+31873,123041,TRUE,Wed Nov 01 04:31:10 +0000 2017,My iPhone just signed itself out of iCloud and I lost all of my synced contacts when I tried to sign back in. @AppleSupport,31872,,Software,No explicit reproach
+31874,AppleSupport,FALSE,Wed Nov 01 12:40:54 +0000 2017,@123042 Let's see if updating the iPhone to iOS 11.1 helps. DM us if it doesn't. https://t.co/80YRnjDFDk https://t.co/GDrqU22YpT,,31875,,
+31875,123042,TRUE,Wed Nov 01 04:59:55 +0000 2017,@AppleSupport This is self explanatory screen shot of one of example of hanging https://t.co/mrQdCzjqXh,31874,31876,,
+31876,AppleSupport,FALSE,Mon Oct 30 17:28:36 +0000 2017,@123042 Great. Let us know which specific iOS version you're running in a DM. https://t.co/GDrqU22YpT,"31877,31875,31878",31879,,
+31879,123042,TRUE,Mon Oct 30 17:17:57 +0000 2017,@AppleSupport 6S,31876,31880,,
+31880,AppleSupport,FALSE,Mon Oct 30 12:28:30 +0000 2017,@123042 That is certainly not the experience we want you to have. Which iPhone model do you use?,31879,31881,,
+31881,123042,TRUE,Mon Oct 30 04:03:52 +0000 2017,"@115858 hi, facing problems of mobile hanging. Moblile gets hanged while having conference call, massaging, etc. become very slow many times",31880,,Software,Disapproval
+31882,AppleSupport,FALSE,Wed Nov 01 12:40:25 +0000 2017,@123043 Let’s work together to get your apps downloading again. Are you downloading updates or new apps? Any messages when downloading?,31883,31884,,
+31883,123043,TRUE,Wed Nov 01 12:49:29 +0000 2017,@AppleSupport Both downloading updates and new apps. No messages shown when I’m downloading.,31885,31882,Software,No explicit reproach
+31885,AppleSupport,FALSE,Wed Nov 01 15:44:00 +0000 2017,@123043 Excellent information. Please send us a DM telling us which iPhone you have and the iOS version it's currently running. https://t.co/GDrqU22YpT,,31883,,
+31884,123043,TRUE,Wed Nov 01 04:52:09 +0000 2017,@AppleSupport I can’t download apps from the app store.,31882,,Software,No explicit reproach
+31886,AppleSupport,FALSE,Wed Nov 01 12:39:32 +0000 2017,@123044 We'd like to help. Could you Direct Message us so we can get more information? https://t.co/GDrqU22YpT,,31887,,
+31887,123044,TRUE,Wed Nov 01 04:39:22 +0000 2017,#iOS11 keeps deleting apps!! For fucks sake @115858 sort your shit!,31886,,Software,Blame
+31888,AppleSupport,FALSE,Wed Nov 01 12:39:32 +0000 2017,@123045 Thanks for that info. Let's go to Settings &gt; General &gt; Reset &gt; Reset Keyboard Dictionary. Then restart &amp; test again.,31889,31890,,
+31889,123045,TRUE,Wed Nov 01 14:07:45 +0000 2017,@AppleSupport It didn’t work.,31891,31888,,
+31891,AppleSupport,FALSE,Wed Nov 01 14:21:00 +0000 2017,@123045 Thanks for giving that a try! Go ahead and reach out to us in DM so we can continue troubleshooting together to resolve. https://t.co/GDrqU22YpT,,31889,,
+31890,123045,TRUE,Wed Nov 01 04:06:07 +0000 2017,@AppleSupport Yes...,31888,31892,,
+31892,AppleSupport,FALSE,Tue Oct 31 21:44:00 +0000 2017,@123045 We certainly want to help! Which version of iOS are you currently running? Have you updated to iOS 11.1?,31890,31893,,
+31893,123045,TRUE,Tue Oct 31 21:35:43 +0000 2017,"I️ hate Chang sometimes, I️ really do.
+
+@AppleSupport, fix the mystery boxes please. https://t.co/w6FieKqMWo",31892,,Software,Blame
+31894,AppleSupport,FALSE,Wed Nov 01 12:39:32 +0000 2017,@123046 Thanks for reaching out. We want to help. Tell us more about what's happening in DM. https://t.co/GDrqU22YpT,,31895,,
+31895,123046,TRUE,Wed Nov 01 04:47:19 +0000 2017,@AppleSupport  somebody trying to get into my account,31894,,,
+31896,AppleSupport,FALSE,Wed Nov 01 12:38:00 +0000 2017,@123047 Thanks for reaching out. DM which iPhone and specific iOS version you are using to get started. https://t.co/GDrqU22YpT,,31897,,
+31897,123047,TRUE,Wed Nov 01 04:14:43 +0000 2017,someone help me what halloween sorcery is this @115858 https://t.co/nZGaYCxLBy,31896,,,
+31898,AppleSupport,FALSE,Wed Nov 01 12:37:25 +0000 2017,@123048 Send us a DM and let us know what version of iOS you're currently running. We'll go from there. https://t.co/GDrqU22YpT,,31899,,
+31899,123048,TRUE,Wed Nov 01 04:07:42 +0000 2017,"After the last update, I cannot hear my phone calls. What is happening? @115858 @AppleSupport",31898,,Software,Disapproval
+31900,AppleSupport,FALSE,Wed Nov 01 12:37:25 +0000 2017,"@123049 We'll be happy to look into this with you. To get started, let us know which iOS version you have installed.",,31901,,
+31901,123049,TRUE,Wed Nov 01 04:13:40 +0000 2017,Nope. @AppleSupport what is going on?,31900,31902,,
+31902,123049,TRUE,Wed Nov 01 04:13:25 +0000 2017,Let’s try this again and see if I️ can actually type the letter I️ lol,31901,,,
+31903,AppleSupport,FALSE,Wed Nov 01 12:37:25 +0000 2017,@123050 We'd be happy to see what's causing Auto-Lock to not work as expected. Let's see if updating helps: https://t.co/80YRnjDFDk,31904,31905,,
+31904,123050,TRUE,Thu Nov 02 21:32:05 +0000 2017,"@AppleSupport I updated to 11.1, and so far it works flawlessly!  Thanks for the new update!",31906,31903,,
+31906,AppleSupport,FALSE,Thu Nov 02 23:43:26 +0000 2017,@123050 You're welcome.,,31904,,
+31905,123050,TRUE,Wed Nov 01 04:15:22 +0000 2017,"@115858 Iphone 8, ios 11.0.2.  Auto lock function not working properly. Will not lock unless i manually press power button. On for hours.",31903,,Hardware,Disapproval
+31907,AppleSupport,FALSE,Wed Nov 01 12:36:26 +0000 2017,@123051 We understand your concern. Let's work together to solve these issues. Does this Wi-Fi issue happen on all networks?,,31908,,
+31908,123051,TRUE,Wed Nov 01 04:26:58 +0000 2017,@1111 @AppleSupport Yes. It became unstable :(,31907,31909,,
+31910,AppleSupport,FALSE,Wed Nov 01 12:35:59 +0000 2017,@123052 We want to help. Are you still seeing a blank black screen on your Mac? Send us a DM. https://t.co/GDrqU22YpT,,31911,,
+31911,123052,TRUE,Wed Nov 01 04:08:07 +0000 2017,"@AppleSupport After updating to 10.13.1 to fix freeze issues of High Sierra, I went to a complete black screen. Test product before release",31910,,Software,Accusation
+31912,AppleSupport,FALSE,Wed Nov 01 12:35:59 +0000 2017,@123053 We're happy to help you with this. Join us in DM so we may better assist you: https://t.co/GDrqU22YpT,,31913,,
+31913,123053,TRUE,Wed Nov 01 04:12:09 +0000 2017,"@115858 iPhone 7 user with iOS 11 having a bug in its calculator app, 1+2+3=24
+Thinking of buying a new apple iPhone x (wondering should I) https://t.co/J9g7i5TTuq",31912,,Software,Disapproval
+31914,AppleSupport,FALSE,Wed Nov 01 12:35:28 +0000 2017,@123054 Battery life is surely important to us &amp; we'll do all we can to help. Which iPhone model &amp; what iOS version is installed?,,31915,,
+31915,123054,TRUE,Wed Nov 01 03:47:58 +0000 2017,"Hey @115858 can you stop focusing on adding more emojis in updates, and start focusing on how to fix my phone’s battery?",31914,,Software,Blame
+31916,AppleSupport,FALSE,Wed Nov 01 12:35:28 +0000 2017,"@123055 We'd like to look into this with you. We recently released iOS 11.1, is this the update your referring to?",31917,31918,,
+31917,123055,TRUE,Thu Nov 02 02:27:11 +0000 2017,@AppleSupport I didn’t know there was this new new update. DLed it and it fixed all the issues I had. Thank you,,31916,,
+31918,123055,TRUE,Wed Nov 01 03:47:57 +0000 2017,@115858 the latest update is very glitchy! Did you do away with the double tap home button to bring the screen down for the PLUS? #notworking,31916,,Software,Blame
+31919,AppleSupport,FALSE,Wed Nov 01 12:35:00 +0000 2017,@123056 This is the expected behavior for notifications. Take a look at this: https://t.co/2txgOv5s2M,31920,31921,,
+31920,123056,TRUE,Wed Nov 01 15:05:06 +0000 2017,@AppleSupport That’s dumb as hell. Why isn’t there an X to close them out all the time? And not have to wait until an X to appear? Bring the X back!,31922,31919,Software,Blame
+31922,AppleSupport,FALSE,Wed Nov 01 15:42:57 +0000 2017,@123056 We can help get you to the right place to make your suggestion. Provide your feedback here:  https://t.co/eTPVYVFyd8,,31920,,
+31921,123056,TRUE,Wed Nov 01 04:09:27 +0000 2017,Is it just me or does the X to close out your notifications only show up sometimes? Does anyone know how to fix that? @AppleSupport https://t.co/qtY6wnrl19,"31919,31923",,,
+31924,AppleSupport,FALSE,Wed Nov 01 12:34:27 +0000 2017,@123057 This is not a legitimate email from Apple. This article explains how to identify and report the email: https://t.co/LNMCdqt6fD,31925,31926,,
+31925,123057,TRUE,Wed Nov 01 12:36:09 +0000 2017,@AppleSupport Noted. Thank you!,31927,31924,,
+31927,AppleSupport,FALSE,Wed Nov 01 15:31:54 +0000 2017,"@123057 No problem, we’re happy to help! Let us know if we can assist with anything in the future. Have a great day!",,31925,,
+31926,123057,TRUE,Wed Nov 01 04:16:10 +0000 2017,"@AppleSupport received this email which i believe happened to be a scammer, sender’s email is suspicious tho. Could u pls clarify this up? https://t.co/Lle0QVQaUP",31924,,,
+31928,AppleSupport,FALSE,Wed Nov 01 12:33:46 +0000 2017,@123058 We'd like to look into this with you. Please DM us your country and current iOS version. https://t.co/GDrqU22YpT,,31929,,
+31929,123058,TRUE,Wed Nov 01 04:22:24 +0000 2017,Okay @115858 fix this shit! I’m tired of seeing these boxes when I’m typing an I.,31928,,Software,Blame
+31930,AppleSupport,FALSE,Wed Nov 01 12:33:40 +0000 2017,@123059 We'll get you pointed in the right direction. Please DM us so we can go over all options. https://t.co/GDrqU22YpT,,31931,,
+31931,123059,TRUE,Wed Nov 01 04:08:22 +0000 2017,@AppleSupport Can I pay for  Care + online with an Apple Store gift card or do I have go into the store?,31930,,,
+31932,AppleSupport,FALSE,Wed Nov 01 12:33:37 +0000 2017,@123060 We've received your DM. Please look for a reply from us there.,,31933,,
+31933,123060,TRUE,Wed Nov 01 04:01:27 +0000 2017,Why do my tweets have hashtags and square question marks? I’m updated to the latest iOS 11.1 @115858 fix me. #apple https://t.co/XzauijV1pG,31932,,Software,Disapproval
+31934,AppleSupport,FALSE,Wed Nov 01 12:33:37 +0000 2017,@123061 Let's take a look at this further for you. Reach out to us in DM with more information. https://t.co/GDrqU22YpT,,31935,,
+31935,123061,TRUE,Wed Nov 01 04:03:16 +0000 2017,"So at midnight my phone just went blank, spun the wheel,and asked me to enter my passcode ...wtf @AppleSupport since os 11 this randomly :(",31934,,Software,Disapproval
+31936,AppleSupport,FALSE,Wed Nov 01 12:33:37 +0000 2017,@123062 Let us help you get this sorted out. Join us in DM so we can better assist you: https://t.co/GDrqU22YpT,,31937,,
+31937,123062,TRUE,Wed Nov 01 04:09:56 +0000 2017,@AppleSupport @AppleSupport whenever I type the letter “i” it auto corrects to a “a ?” What is going on!????,31936,31938,Software,No explicit reproach
+31938,123062,TRUE,Wed Nov 01 04:08:33 +0000 2017,@AppleSupport whenever I️ type the letter “i” it auto corrects to a “a ?” What is going on!????,31937,,,
+31939,AppleSupport,FALSE,Wed Nov 01 12:32:36 +0000 2017,"@123063 Are you disabling Bluetooth from Control Center? If so, this is expected in iOS 11. Here's more info: https://t.co/vzVz37YMv0",,31940,,
+31940,123063,TRUE,Wed Nov 01 03:53:24 +0000 2017,HEY @115858 WHY IS MY BLUETOOTH CONSTANTLY TURNING ITSELF ON BY ITSELF I WANT ANSWERS,"31941,31939",,Software,Accusation
+31942,AppleSupport,FALSE,Wed Nov 01 12:32:05 +0000 2017,@123064 We'd like to help you out. Which device are you using and which iOS are you running?,"31943,31944",31945,,
+31943,123065,TRUE,Wed Nov 01 12:42:02 +0000 2017,@AppleSupport @123064 iPhone 7; thinking of Apple Watch 3 plus cellular.,,31942,,
+31944,123064,TRUE,Wed Nov 01 12:48:32 +0000 2017,@AppleSupport 7 plus latest iOS,31946,31942,,
+31946,AppleSupport,FALSE,Wed Nov 01 15:41:46 +0000 2017,"@123064 We'd like you to reset your Keyboard Dictionary from Settings &gt; General &gt; Reset. Next, restart your iPhone. Any changes?","31947,31948",31944,,
+31947,123064,TRUE,Wed Nov 01 15:54:46 +0000 2017,@AppleSupport Wait no never mind I️ still can’t type “I️”,31949,31946,Software,Disapproval
+31949,AppleSupport,FALSE,Wed Nov 01 16:22:06 +0000 2017,@123064 We'd be happy to look into this with you further. DM us using the link below and we'll go from there. https://t.co/GDrqU2kzhr,,31947,,
+31948,123064,TRUE,Wed Nov 01 15:45:09 +0000 2017,"@AppleSupport All good, thanks buds",,31946,,
+31945,123064,TRUE,Wed Nov 01 03:55:07 +0000 2017,"Yo @AppleSupport  what’s up with this glitch every time I️ try to type the letter “I️” 
+
+I",31942,,Software,Disapproval
+31950,AppleSupport,FALSE,Wed Nov 01 12:31:06 +0000 2017,"@123066 Let's team up on this. Send us a DM with the iOS version your iPhone is running, and we'll meet you there. https://t.co/GDrqU22YpT",,31951,,
+31951,123066,TRUE,Wed Nov 01 04:07:51 +0000 2017,@AppleSupport thoughts https://t.co/W0JxkSxOU8,31950,31952,,
+31952,123066,TRUE,Wed Nov 01 04:05:50 +0000 2017,Phones on 10% btw https://t.co/37e8246vZQ,31951,,,
+31953,AppleSupport,FALSE,Wed Nov 01 12:30:30 +0000 2017,"@123067 We have received your DM and thank you for the time required to share this information with us, we will respond in DM shortly.",,31954,,
+31954,123067,TRUE,Wed Nov 01 04:02:51 +0000 2017,"@AppleSupport everytime I go into social media I cannot DM anyone photos, not on twitter or Facebook. I have over 7k photos here it’s says 0 https://t.co/x2U9OUvota",31953,,Software,Disapproval
+31955,AppleSupport,FALSE,Wed Nov 01 12:30:30 +0000 2017,@123068 Great. Let us know if you have any further questions or concerns. We're happy to help.,,31956,,
+31956,123068,TRUE,Wed Nov 01 04:03:30 +0000 2017,@AppleSupport That fixed it,31955,31957,,
+31957,AppleSupport,FALSE,Tue Oct 31 17:39:25 +0000 2017,@123068 We'd recommend creating a backup of the data on both devices and updating to iOS 11.1. Please let us know if this helps.,31956,31958,,
+31958,123068,TRUE,Tue Oct 31 17:32:09 +0000 2017,@AppleSupport iPad 11.0.3 iPhone 11.0.3 and yes I have tried unpairing and issue still persisted,31957,31959,,
+31959,AppleSupport,FALSE,Tue Oct 31 17:25:43 +0000 2017,"@123068 Alright, can you tell us what iOS version you're currently on?  Also, have you tried unpairing and pairing your AirPods again?",31958,31960,,
+31960,123068,TRUE,Tue Oct 31 17:11:48 +0000 2017,@AppleSupport iPad and iPhone,31959,31961,,
+31961,AppleSupport,FALSE,Tue Oct 31 17:11:00 +0000 2017,"@123068 We can certainly take a look!  To begin, does this occur with all devices or just one?",31960,31962,,
+31962,123068,TRUE,Tue Oct 31 16:57:08 +0000 2017,@AppleSupport AirPods are connected but don’t play audio anymore any troubleshooting tips?,31961,,Software,Disapproval
+31963,AppleSupport,FALSE,Wed Nov 01 12:29:27 +0000 2017,@123069 Send us a DM so we can help. We'd like to get some more information on what happened here. https://t.co/GDrqU22YpT,,31964,,
+31964,123069,TRUE,Wed Nov 01 03:36:58 +0000 2017,@115858 shards of glass literally stabbed me when my screen broke. Fuck you apple I phone.,31963,,Hardware,Accusation
+31965,AppleSupport,FALSE,Wed Nov 01 12:29:26 +0000 2017,"@123070 Let's look into this together. Which device are you experiencing this on, and which software version is it running?",,31420,,
+31420,123070,TRUE,Wed Nov 01 04:04:38 +0000 2017,@122928 @AppleSupport I’ve had the same problem all day.,31965,31419,,
+32353,AppleSupport,FALSE,Wed Nov 01 12:59:00 +0000 2017,"@123166 Let's look into this together. DM us the device you're experiencing this on, and we'll get started. https://t.co/GDrqU22YpT",32354,32355,,
+32354,123166,TRUE,Wed Nov 01 18:03:06 +0000 2017,@AppleSupport No thanks. I’ll just get a google phone.,,32353,,
+32355,123166,TRUE,Wed Nov 01 06:25:34 +0000 2017,@115858 1+2+3=23?? On iOS 11!!! You know it sucks. Fix it or you’re going down as a company.,32353,,Software,Accusation
+32356,AppleSupport,FALSE,Wed Nov 01 12:58:00 +0000 2017,@123167 Send us a DM and let us know how long your battery is lasting. We'll help. https://t.co/GDrqU22YpT,32357,9212,,
+32357,123167,TRUE,Wed Nov 01 15:52:44 +0000 2017,@AppleSupport No thanks. My fiancé works tech support for Apple. He complains about the same thing.,,32356,,
+9212,123167,TRUE,Wed Nov 01 06:04:41 +0000 2017,@AppleSupport Fix our iOS 11.03 battery issue. I’m on a 7 plus. @1257,32356,9200,Hardware,Disapproval
+32358,AppleSupport,FALSE,Wed Nov 01 12:57:41 +0000 2017,@123168 This resource should do the trick. Check out the steps under 'Turn on Automatic Downloads': https://t.co/2oRvemLiMD,32359,32360,,
+32359,123168,TRUE,Wed Nov 01 13:09:57 +0000 2017,@AppleSupport I meant auto renewing purchases per week or month like the FemaleFitness app for example,32361,32358,Service,No explicit reproach
+32361,AppleSupport,FALSE,Wed Nov 01 15:39:00 +0000 2017,@123168 Got it. This article should do the trick for that: https://t.co/YKDbvueXrq,,32359,,
+32360,123168,TRUE,Wed Nov 01 06:01:43 +0000 2017,@AppleSupport how can I unsubscribe to an auto renewing app in my iPhone?,32358,,,
+32362,AppleSupport,FALSE,Wed Nov 01 12:57:41 +0000 2017,@123169 We're here to help. What specific issues are you experiencing with your device?,32363,32364,,
+32363,123169,TRUE,Thu Nov 02 04:10:55 +0000 2017,@AppleSupport It’s glitching when I try to erase pictures or go onto new apps,32365,32362,Software,Disapproval
+32365,AppleSupport,FALSE,Thu Nov 02 13:10:52 +0000 2017,@123169 Let's see what we can do. Send us a DM and let us know what you mean by glitching. https://t.co/GDrqU22YpT,,32363,,
+32364,123169,TRUE,Wed Nov 01 06:19:27 +0000 2017,Why is my BRAND NEW iPhone 7 already glitching @115858 ??🙃 I hate you guys,32362,,Software,Blame
+32366,AppleSupport,FALSE,Wed Nov 01 12:57:41 +0000 2017,@123062 Thanks for reaching out. DM which iPhone and specific iOS version you are using to get started. https://t.co/GDrqU22YpT,,32367,,
+32367,123062,TRUE,Wed Nov 01 05:26:47 +0000 2017,Anyone else having #IOSissues ? Everytime i type “i” it auto corrects to something else. 😡 @115858,32366,,Software,Blame
+32368,AppleSupport,FALSE,Wed Nov 01 12:56:29 +0000 2017,@123170 We can definitely look into this with you. Which device are you using? DM us and let us know. https://t.co/GDrqU22YpT,,32369,,
+32369,123170,TRUE,Wed Nov 01 06:18:21 +0000 2017,@AppleSupport fix your shit. See this I️ get to it girl it’s a glitch,32368,,Software,Blame
+32370,AppleSupport,FALSE,Wed Nov 01 12:55:53 +0000 2017,"@123171 Thanks for reaching out. We are always happy to help. Are you running iOS 11.1? If not, learn how here: https://t.co/80YRnjDFDk",32371,9214,,
+32371,123171,TRUE,Wed Nov 01 13:56:34 +0000 2017,@AppleSupport Thanks! I have iOS 11.1 but i dont see the new emojis 😫,32372,32370,,
+32372,AppleSupport,FALSE,Wed Nov 01 14:07:31 +0000 2017,@123171 Thanks for following up. Send us a DM so we can look into this with you there. https://t.co/GDrqU22YpT,,32371,,
+9214,123171,TRUE,Wed Nov 01 06:17:12 +0000 2017,@AppleSupport I have the iPhone 7 Plus but i can’t do that 😢,32370,9200,,
+32373,AppleSupport,FALSE,Wed Nov 01 12:55:53 +0000 2017,@123172 What kind of issues are you having? We can help out.,,32374,,
+32374,123172,TRUE,Wed Nov 01 06:40:12 +0000 2017,Now I️ see I’m not the only one whose phone is acting up cuz @115858 dropped a new phone. They get on my nerves with that dumb shit.,32373,,Software,Disapproval
+32375,AppleSupport,FALSE,Wed Nov 01 12:55:00 +0000 2017,@123173 We offer support via Twitter in English. Get help in Spanish here: https://t.co/IBIY3vMgPj or join https://t.co/OczyRx7IOs,,32376,,
+32376,123173,TRUE,Wed Nov 01 06:05:03 +0000 2017,"Oye @115858, muy bonitos tus nuevos emojis pero, ¿para cuando el poder desactivar (REAL) el Wifi y el Bluetooth desde el CC?",32375,,,
+32377,AppleSupport,FALSE,Wed Nov 01 12:55:00 +0000 2017,"@123174 This is expected behavior. https://t.co/tmRhWEkIq4 emails cannot be changed, but you could use an alias: https://t.co/tewQI88gby",32378,32379,,
+32378,123174,TRUE,Wed Nov 01 12:57:44 +0000 2017,"@AppleSupport Hi. This isn’t expected behaviour as you rolled out a change last night enabling the ability to do this. 
+https://t.co/cOodP8PCoU",32380,32377,Software,Disapproval
+32380,AppleSupport,FALSE,Wed Nov 01 15:39:32 +0000 2017,@123174 Are you following the steps here to change it: https://t.co/xuZEqdPMFW Let us know in DM. https://t.co/GDrqU22YpT,,32378,,
+32379,123174,TRUE,Wed Nov 01 06:08:42 +0000 2017,"Hey @115858 @AppleSupport, not sure you tested EVERYTHING when implementing the ability to switch #iCloud account emails! https://t.co/GebmTtpdCc",32377,,,
+32381,AppleSupport,FALSE,Wed Nov 01 12:54:30 +0000 2017,@123175 We want your Mac to work as expected. Does this message come back up if you click the Restart button?,32382,32383,,
+32382,123175,TRUE,Wed Nov 01 13:08:28 +0000 2017,@AppleSupport Yes. I’m sure sleep wake failure is the cause of this..!,32384,32381,,
+32384,AppleSupport,FALSE,Wed Nov 01 15:42:26 +0000 2017,"@123175 We’d love to help further. To start, please send us a DM letting us know which Mac you’re using. https://t.co/GDrqU22YpT",,32382,,
+32383,123175,TRUE,Wed Nov 01 06:21:40 +0000 2017,Hey @AppleSupport this is what happened after 10.13.1 please advise.!! https://t.co/ak14ZArtkf,32381,,,
+32385,AppleSupport,FALSE,Wed Nov 01 12:54:29 +0000 2017,@123176 We'd like to take a closer look at what's happening. DM us with what type of iPhone you're using. https://t.co/GDrqU22YpT,32386,32387,,
+32386,123176,TRUE,Wed Nov 01 13:14:36 +0000 2017,@AppleSupport I just noticed I need to update to 11.1 so I’ll do that and make sure to contact y’all if it does it again!,32388,32385,,
+32388,AppleSupport,FALSE,Wed Nov 01 13:45:45 +0000 2017,"@123176 OK, sounds good. We'll be here for you if you need anything further.",,32386,,
+32387,123176,TRUE,Wed Nov 01 05:43:46 +0000 2017,@123177 @115858 🙋🏻 it doesn’t do it too often but it has started randomly restarting and it’s brand new.. maybe a problem with the update..,"32385,32389",32390,Software,No explicit reproach
+32390,123177,TRUE,Wed Nov 01 03:12:08 +0000 2017,Anyone else’s iPhone randomly die when it’s not even on low battery? Idk if it’s the @115858 update or what,"32391,32387",,Hardware,No explicit reproach
+32392,AppleSupport,FALSE,Wed Nov 01 12:53:42 +0000 2017,@123178 We'd like to help with your issue. DM us and tell us more about what's happening with your iPhone 6s. https://t.co/GDrqU22YpT,,32393,,
+32393,123178,TRUE,Wed Nov 01 05:42:51 +0000 2017,@115858  I am so fed up w/your “updates” making my iPhone 6s operate like 1990’s dial up! Ur geniuses s:b able to figure out new v. Old Tech.,32392,,Software,Blame
+32394,AppleSupport,FALSE,Wed Nov 01 12:53:42 +0000 2017,@123179 We're happy to assist. Which iOS 11 version are you currently running? Go to Settings &gt; General &gt; About for the version.,,32395,,
+32395,123179,TRUE,Wed Nov 01 04:59:44 +0000 2017,"Dear @115858, what you've done to my iPhone 6 w/ IOS 11 should be a crime. Thanks 4 updating 2 useless. Makes me want 2 cancel my X pre-order","32394,32396",,Software,Blame
+32397,AppleSupport,FALSE,Wed Nov 01 12:53:08 +0000 2017,@123180 Thanks for reaching out; we'd like to help. When did you first encounter this issue?,,32398,,
+32398,123180,TRUE,Wed Nov 01 06:15:59 +0000 2017,"@AppleSupport I’m late to the complaining party, but y’all I keep having to restart my phone just to make a call 🙄",32397,,Software,Disapproval
+32399,AppleSupport,FALSE,Wed Nov 01 12:52:02 +0000 2017,@123181 We'd be happy to provide you with some info. Start by taking a look at the following article: https://t.co/xuZEqdPMFW,32400,32401,,
+32400,123181,TRUE,Wed Nov 01 15:48:44 +0000 2017,@AppleSupport Yes. I read and did that. I get a message that says I cannot change my Apple ID to an email ending in @798. Which is contrary to the document,32402,32399,Service,Disapproval
+32402,AppleSupport,FALSE,Wed Nov 01 16:13:41 +0000 2017,@123181 We'd like to take a closer look at this with you. Send us a DM and we'll meet up with you there. https://t.co/GDrqU22YpT,,32400,,
+32401,123181,TRUE,Wed Nov 01 04:39:10 +0000 2017,Hey @AppleSupport I heard I can change my Apple ID to my @798 email but when I try it says nope. What gives? Spent an hour signing out &amp; in.,"32399,32403",,,
+32404,AppleSupport,FALSE,Wed Nov 01 12:52:00 +0000 2017,@123182 We'd like to work on this with you. Which device are you using and which iOS are you on? Check here: Settings &gt; General &gt; About.,,32405,,
+32405,123182,TRUE,Wed Nov 01 05:02:11 +0000 2017,Can y’all fix the I character please?! I️m tired of seeing this I️ @AppleSupport,32404,,Software,Disapproval
+32406,AppleSupport,FALSE,Wed Nov 01 12:51:30 +0000 2017,"@123183 Let's work together to figure it out. To start, which exact iOS version do you have installed?",32407,32408,,
+32407,123183,TRUE,Wed Nov 01 15:03:02 +0000 2017,@AppleSupport 11.1,32409,32406,,
+32409,AppleSupport,FALSE,Wed Nov 01 15:51:32 +0000 2017,@123183 Thanks for that information.  Does this occur within all applications?  Let us know in DM. https://t.co/GDrqU22YpT,,32407,,
+32408,123183,TRUE,Wed Nov 01 05:47:01 +0000 2017,Hey @AppleSupport what is this? https://t.co/w5U5vm212P,"32410,32406",,,
+32411,AppleSupport,FALSE,Wed Nov 01 12:50:33 +0000 2017,@123184  We'd like to look into the issues you're having. DM us your country and we'll go from there. https://t.co/GDrqU22YpT,,32412,,
+32412,123184,TRUE,Wed Nov 01 05:54:36 +0000 2017,"@AppleSupport pls let folks downgrade to ios 10.3.3, been an apple fanboy but iOS 11 is the worst i cant put up with this glitchy OS anymore",32411,,Software,Disapproval
+32413,AppleSupport,FALSE,Wed Nov 01 12:50:33 +0000 2017,@123185 We want to help with this. Reach out to us in DM with more information. https://t.co/GDrqU22YpT,,32414,,
+32414,123185,TRUE,Wed Nov 01 05:35:12 +0000 2017,@AppleSupport I keep getting a question mark inside a box?? I️ updated my phone and it’s still doing it. 🤦🏽‍♀️,32413,,Software,Disapproval
+32415,AppleSupport,FALSE,Wed Nov 01 12:49:28 +0000 2017,@123186 We'd love to look into this. Could you Direct Message us and let us know what iOS version you're on? https://t.co/GDrqU22YpT,,32416,,
+32416,123186,TRUE,Wed Nov 01 05:40:22 +0000 2017,@AppleSupport iOS 11 is so slow on my iPhone 5S. For example the camera app takes 5-10 seconds before it can take a photo. What gives?🤦‍♂️,32415,,Software,No explicit reproach
+32417,AppleSupport,FALSE,Wed Nov 01 12:49:01 +0000 2017,@123187 We'd be happy to see how we can help. Which device and iOS version are you using?,,32418,,
+32418,123187,TRUE,Wed Nov 01 05:38:20 +0000 2017,@115858 fix this freaking update and make it stop turning my I’s into I️,32417,32419,Software,Disapproval
+32419,123187,TRUE,Wed Nov 01 05:25:12 +0000 2017,Stayed home so I️ could study for the exam I️ have tomorrow.... I️ took a bath and read a book instead 🤷🏼‍♀️,32418,,,
+32420,AppleSupport,FALSE,Wed Nov 01 12:49:00 +0000 2017,@123188 We can help! What happens after it says verifying. Is that when it restarts or are you restarting it manually?,32421,32422,,
+32421,123188,TRUE,Wed Nov 01 14:11:41 +0000 2017,@AppleSupport After it says verifying it restarts automatically,32423,32420,,
+32423,AppleSupport,FALSE,Wed Nov 01 14:24:00 +0000 2017,"@123188 Understood! Let's try all the steps listed here: https://t.co/Ui1yTnOCUz Let us know the results once completed,",,32421,,
+32422,123188,TRUE,Wed Nov 01 06:01:03 +0000 2017,"@AppleSupport hey I'm facing problem updating my Iphone to iOS 11 whenever I wanna update it, a message pop up says verifying","32424,32420",,Software,No explicit reproach
+32425,AppleSupport,FALSE,Wed Nov 01 12:49:00 +0000 2017,@123189 We can help out. Could you Direct Message us and let us know what iOS version you're on? https://t.co/GDrqU22YpT,,32426,,
+32426,123189,TRUE,Wed Nov 01 06:04:33 +0000 2017,@AppleSupport why does my iPhone keep changing my i’s to I️ I️ I️ ??? 🤬🤬🤬,32425,,Software,Blame
+32427,AppleSupport,FALSE,Wed Nov 01 12:46:36 +0000 2017,@123190 We can help with your Touch ID. Try these steps to start: https://t.co/xqiXha6yeB Did that help?,,32428,,
+32428,123190,TRUE,Wed Nov 01 05:33:38 +0000 2017,Amma asking @2084: Can you fix my @115858 thumbprint for me? I think my thumb has changed from washing dishes.,32427,,,
+32429,AppleSupport,FALSE,Wed Nov 01 12:46:01 +0000 2017,@123191 Tell us more about what's happening. Please send us a DM with additional details. https://t.co/GDrqU22YpT,,32430,,
+32430,123191,TRUE,Wed Nov 01 04:53:50 +0000 2017,@AppleSupport what’s going on with this issue???,32429,32431,,
+32431,123191,TRUE,Wed Nov 01 04:49:47 +0000 2017,"So can we talk about how the letter *eye* is messing up on iPhones lol when *eye* type the letter *eye*, *eye* get this......",32430,,Software,Disapproval
+32432,AppleSupport,FALSE,Wed Nov 01 12:45:38 +0000 2017,@123192 We're glad to look into all options with you to have your iPhone serviced. Please DM us to proceed. https://t.co/GDrqU22YpT,,32433,,
+32433,123192,TRUE,Wed Nov 01 05:02:15 +0000 2017,@AppleSupport My iPhone screen glass is completely cracked. Still the touch screen works. Can I change the glass alone or the display too?,32432,,Hardware,No explicit reproach
+32434,AppleSupport,FALSE,Wed Nov 01 12:45:00 +0000 2017,"@123193 We can help with that and want your iPhone working as expected. To clarify, which version of iOS 11 do you have installed?",32435,32436,,
+32435,123193,TRUE,Wed Nov 01 13:05:44 +0000 2017,@AppleSupport 11.1,32437,32434,,
+32437,AppleSupport,FALSE,Wed Nov 01 15:40:31 +0000 2017,@123193 Have you tried updating your apps to the latest version? Does that help? When are they unresponsive? Please send us a DM. https://t.co/GDrqU22YpT,,32435,,
+32436,123193,TRUE,Wed Nov 01 05:17:50 +0000 2017,@AppleSupport ios11 made my 7plus so laggy &amp; it freezes on apps 24/7. Please fix this,32434,,Software,Disapproval
+32438,AppleSupport,FALSE,Wed Nov 01 12:44:36 +0000 2017,@123194 Thanks for bringing this to our attention. Click here to connect with us in DM. We'll pick up there: https://t.co/GDrqU22YpT,,32439,,
+32439,123194,TRUE,Wed Nov 01 04:08:49 +0000 2017,So it’s not only my shit doing this right ?? https://t.co/76Mx0oKC60,32438,,,
+32440,AppleSupport,FALSE,Wed Nov 01 12:44:36 +0000 2017,"@123195 Sure is phishing. Learn more about phishing and suspicious emails, as well as how to report them here: https://t.co/LNMCdqt6fD",32441,32442,,
+32441,123195,TRUE,Wed Nov 01 12:50:30 +0000 2017,@AppleSupport Thanks! Reported!,,32440,,
+32442,123195,TRUE,Wed Nov 01 05:08:34 +0000 2017,"@AppleSupport It looks like spam, but it bypassed my spam filter. cc: @123196 https://t.co/BORlKFTmWz",32440,,,
+33314,AppleSupport,FALSE,Wed Nov 01 13:14:24 +0000 2017,"@123363 We want your iPhone running great, too. What obstacles are you facing that we can help with today?",33315,33316,,
+33315,123363,TRUE,Wed Nov 01 13:15:38 +0000 2017,@AppleSupport Battery dies fast as hell now. Phone always is freezing up and I end up having to wait like 15 minutes for it to get unfreeze,33317,33314,Software,Disapproval
+33317,AppleSupport,FALSE,Wed Nov 01 13:43:25 +0000 2017,@123363 Got it. Which iPhone and iOS version are you using under Settings &gt; General &gt; About?,33318,33315,,
+33318,123363,TRUE,Wed Nov 01 13:46:36 +0000 2017,@AppleSupport 7 Plus and 11.0.3,33319,33317,,
+33319,AppleSupport,FALSE,Wed Nov 01 13:53:00 +0000 2017,@123363 Install our newest iOS 11.1 update to help: https://t.co/80YRnjDFDk Let us know if this helps improve these issues.,"33320,33321",33318,,
+33320,123363,TRUE,Thu Nov 02 00:24:04 +0000 2017,@AppleSupport So far so bad,,33319,,
+33321,123363,TRUE,Sat Nov 04 02:58:50 +0000 2017,@AppleSupport Why do you guys do this,,33319,,
+33316,123363,TRUE,Wed Nov 01 08:03:03 +0000 2017,Why did my phone turn to shit after all these recent updates? 🤔@AppleSupport,33314,,,
+33322,AppleSupport,FALSE,Wed Nov 01 13:14:24 +0000 2017,@123364 We appreciate the information! We definitely want to help you with this. Please send us a DM. https://t.co/GDrqU22YpT,,33323,,
+33323,123364,TRUE,Wed Nov 01 07:16:40 +0000 2017,@115858 Fail on your website from an iPhone/Safari - tap the special opening hours link and nothing happens https://t.co/rOOUxIwWgF,33322,,Software,Blame
+33324,AppleSupport,FALSE,Wed Nov 01 13:13:27 +0000 2017,@123365 We love to hear suggestions. You can also tell us more about yours here: https://t.co/ODFtc9V7Tq,,33325,,
+33325,123365,TRUE,Wed Nov 01 07:43:15 +0000 2017,"@115858 can there be an option to ""mute"" certain emojis? It's always annoying to scroll past the flags or numbers which I rarely need",33324,,,
+33326,AppleSupport,FALSE,Wed Nov 01 13:12:57 +0000 2017,"@118837  Since our Twitter support is available in English, get help at https://t.co/IBIY3vMgPj or join https://t.co/pvaOFfPbjt",,13956,,
+13956,118837,TRUE,Wed Nov 01 08:17:59 +0000 2017,"@118935 @115858 @AppleSupport @118936 Eu tbm, ja redefini varias vezes a senha e nada, mas ai o suporte me mandou um link e eu marquei hj para alguém da apple me ligar e ajudar.",33326,13591,,
+33327,AppleSupport,FALSE,Wed Nov 01 13:12:00 +0000 2017,@123366 That should not be happening. Let us help. Tell us more about this in DM. https://t.co/GDrqU22YpT,33328,9275,,
+33328,123367,TRUE,Thu Nov 02 13:15:01 +0000 2017,@AppleSupport @123366 Mee too,33329,33327,,
+33329,123368,TRUE,Sat Nov 04 10:34:45 +0000 2017,@123367 @AppleSupport @123366 Mee to same issue,,33328,,
+9275,123366,TRUE,Wed Nov 01 07:53:37 +0000 2017,@AppleSupport I updated to iOS 11.1 and the phone get really warm and the battery dropped by 10% in 10 minuets when I watched videos in YouTube. iPhone 7+,"33330,33327,33331,33332,33333,33334,33335",9200,Hardware,No explicit reproach
+33336,AppleSupport,FALSE,Wed Nov 01 13:11:36 +0000 2017,@123369 You've come to the right place for help. What type of device are you using? Let us know via DM. https://t.co/GDrqU22YpT,33337,33338,,
+33337,123370,TRUE,Wed Nov 01 13:14:40 +0000 2017,@AppleSupport @123369 ALL THE DEVICES GET IT,,33336,,
+33338,123369,TRUE,Wed Nov 01 07:25:32 +0000 2017,@AppleSupport the weird symbol thing when I️ type happens to me,33336,,Software,No explicit reproach
+33339,AppleSupport,FALSE,Wed Nov 01 13:11:00 +0000 2017,"@123371 Let's work on it together. Which iPhone is it, and which version of iOS does it have? How often is it restarting?",33340,33341,,
+33340,123371,TRUE,Wed Nov 01 16:18:41 +0000 2017,@AppleSupport The newer version and the 7 plus,33342,33339,,
+33342,AppleSupport,FALSE,Wed Nov 01 17:07:32 +0000 2017,"@123371 Thank you. Are all of your apps up to date? Send us a DM, and we'll go from there. https://t.co/GDrqU22YpT",,33340,,
+33341,123371,TRUE,Wed Nov 01 07:13:10 +0000 2017,Wtf @115858 why my iPhone keep restarting itself 🙄😡,33339,,Software,Disapproval
+33343,AppleSupport,FALSE,Wed Nov 01 13:11:00 +0000 2017,@123372 We're here to help. Let's take this to DM and we'll check this out there. https://t.co/GDrqU22YpT,33344,33345,,
+33344,123370,TRUE,Wed Nov 01 13:15:24 +0000 2017,@AppleSupport @123372 YALL STILL HAVENT HELPED. MILLIONS OF PEOPLE HAVE THIS PROBLEM .,,33343,,
+33345,123372,TRUE,Wed Nov 01 07:04:58 +0000 2017,@115858 why is my phone changing every capital “I️” to a stupid box and a question mark,33343,33346,Software,Disapproval
+33346,123372,TRUE,Wed Nov 01 04:45:41 +0000 2017,anyone else’s iPhone autocorrecting the capital letter “I️” to an “a” and a question mark??? https://t.co/bKBfzFcBIZ,33345,,,
+33347,AppleSupport,FALSE,Wed Nov 01 13:10:33 +0000 2017,@123373 We understand wanting to get this resolved. Get in touch with our Developer support here: https://t.co/MN29maiV1D,33348,33349,,
+33348,123373,TRUE,Wed Nov 01 21:27:10 +0000 2017,@AppleSupport Got it solved by deleting cache files/killing procs etc. There is obvs. an ongoing issue with app store+xcode - please fix FFS!,,33347,,
+33349,123373,TRUE,Wed Nov 01 05:55:17 +0000 2017,@115858 appstore giving me grief AGAIN trying to update xcode been at '0 bytes of 5G - less than a minute' for hours now.,33347,,Software,Accusation
+33350,AppleSupport,FALSE,Wed Nov 01 13:09:31 +0000 2017,@123374 Thanks for getting in touch. We'd like to assist. DM us and we'll go from there. https://t.co/GDrqU22YpT,,33351,,
+33351,123374,TRUE,Wed Nov 01 06:49:46 +0000 2017,@AppleSupport Why am I loosing songs I’ve downloaded on Apple Music. It won’t let me download them again either. Greyed our on playlists too,33350,,Software,Disapproval
+33352,AppleSupport,FALSE,Wed Nov 01 13:09:00 +0000 2017,@123375 Let's get this resolved. Are you still experiencing this issue? Reply in DM to get started. https://t.co/GDrqU22YpT,,33353,,
+33353,123375,TRUE,Wed Nov 01 07:50:28 +0000 2017,#iOS11.1 is taking iPhones into consistent boot loops !! It remains for a couple of hours boot looping over and over then it gets back on again. This happened since the betas. I thought it's a bug but even now with the official 11.1 it happened. @AppleSupport @115858 https://t.co/Q5vk9E0I0W,33352,,Software,Disapproval
+33354,AppleSupport,FALSE,Wed Nov 01 13:09:00 +0000 2017,@123376 We'd like to hear more about this complaint. DM us with more details at the link below please. https://t.co/GDrqU22YpT,,33355,,
+33355,123376,TRUE,Wed Nov 01 07:00:47 +0000 2017,"@AppleSupport (Saurabh at Singapore, kindly get in touch with your team to brief what you said, they are coming up with new stories #macbook",33354,,,
+33356,AppleSupport,FALSE,Wed Nov 01 13:07:34 +0000 2017,@123377 We'd like to look into this with you. Please click here to connect with us in DM. We'll continue there. https://t.co/GDrqU22YpT,,33357,,
+33357,123377,TRUE,Wed Nov 01 06:34:50 +0000 2017,@115858 @AppleSupport Congrats. IOS 11.1 is making my iPhone 6 even more glitchy and prone to freezing than it was before. #WTF,33356,,,
+33358,AppleSupport,FALSE,Wed Nov 01 13:07:03 +0000 2017,"@123378 Let's team up on this. Send us a DM with more information, and we'll continue from there. https://t.co/GDrqU22YpT",,33359,,
+33359,123378,TRUE,Wed Nov 01 06:56:20 +0000 2017,"@123379 @115858 I got the new iPhone 8 Plus and since the 11.3 update, it will NOT auto-lock after 30 seconds as I’ve set! Killing my GD battery!!",33358,33360,Software,Disapproval
+33360,123379,TRUE,Wed Nov 01 06:16:39 +0000 2017,Did anyone do the update @115858 and now your phone is having charging issues? Phones not even a year old. Driving me crazy,"33361,33362,33363,33364,33365,33366,33367,33368,33359,33369",,,
+33370,AppleSupport,FALSE,Wed Nov 01 13:07:01 +0000 2017,@123380 We're happy to assist. Which iOS 11 version are you currently running? Go to Settings &gt; General &gt; About for the version.,33371,33372,,
+33371,123380,TRUE,Wed Nov 01 13:09:24 +0000 2017,@AppleSupport The latest one.,33373,33370,,
+33373,AppleSupport,FALSE,Wed Nov 01 15:39:33 +0000 2017,@123380 We want to look into this further with you. Can you send us a DM and let us know the device model you're using? https://t.co/GDrqU22YpT,33374,33371,,
+33374,123380,TRUE,Wed Nov 01 15:57:46 +0000 2017,@AppleSupport What’s the point I’ve done this last time you did a diagnostics with my battery and did nothing,,33373,,
+33372,123380,TRUE,Wed Nov 01 06:15:59 +0000 2017,@AppleSupport Please fix your Siri on iOS 11 cuts out mid sentence it’s very annoying and it eats the battery like there’s no tomorrow!!!!,33370,,Hardware,Disapproval
+33375,AppleSupport,FALSE,Wed Nov 01 13:06:28 +0000 2017,@123381 We'd like to look into what's going on with those SOS calls. Can you tell us more about what's happening?,33376,33377,,
+33376,123381,TRUE,Wed Nov 01 13:08:04 +0000 2017,@AppleSupport My watch seemed to auto dial the sos line whilst I was cycling this morning.,33378,33375,Software,No explicit reproach
+33378,AppleSupport,FALSE,Wed Nov 01 15:39:32 +0000 2017,@123381 Check out the following article for more info on SOS dialing with the side button of your watch: https://t.co/d6QamJ5JyS,33379,33376,,
+33379,123381,TRUE,Wed Nov 01 17:19:43 +0000 2017,@AppleSupport Thanks!,33380,33378,,
+33380,AppleSupport,FALSE,Wed Nov 01 17:53:33 +0000 2017,@123381 You're very welcome and please enjoy the rest of your day!,,33379,,
+33377,123381,TRUE,Wed Nov 01 07:27:03 +0000 2017,Anyone any tips to prevent an @115858 watch accidentally placing SOS calls?,33375,,,
+33381,AppleSupport,FALSE,Wed Nov 01 13:06:00 +0000 2017,"@123382 We'd like to look into this. To start, which device are you experiencing this on, and which software version is it running?","33382,33383",33384,,
+33382,123370,TRUE,Wed Nov 01 13:21:13 +0000 2017,@AppleSupport @123382 Girl they don’t know how to fix it,33385,33381,Software,Blame
+33385,123382,TRUE,Wed Nov 01 15:22:13 +0000 2017,@123370 @AppleSupport they better lol this is annoying,,33382,,
+33383,123382,TRUE,Wed Nov 01 15:21:54 +0000 2017,@AppleSupport iphone 8 plus. the latest update. this has been happening on several other phones i️ use. i️ believe this is a software issue,"33386,33387",33381,Software,Disapproval
+33386,123383,TRUE,Wed Nov 01 15:27:07 +0000 2017,@123382 @AppleSupport My phone is experiencing the same thing and I️ have the 7 with the latest update...,33388,33383,,
+33388,AppleSupport,FALSE,Wed Nov 01 15:48:27 +0000 2017,@123383 We'd like to look into this with you. DM us and we'll go from there. https://t.co/GDrqU22YpT,,33386,,
+33387,AppleSupport,FALSE,Wed Nov 01 15:47:37 +0000 2017,"@123382 Thanks for that information. DM us the exact iOS version your iPhone is running, and we'll continue from there. https://t.co/GDrqU22YpT",,33383,,
+33384,123382,TRUE,Wed Nov 01 06:56:55 +0000 2017,"- what is up with the letter “eye” button @AppleSupport?! for like a 4 days now, the letter “eye” has been turning into this i️ 😐",33381,,Software,Disapproval
+33389,AppleSupport,FALSE,Wed Nov 01 13:05:00 +0000 2017,@123384 We want to help you resolve this keyboard issue. Which iOS version is currently installed?,33390,33391,,
+33390,123384,TRUE,Wed Nov 01 15:23:15 +0000 2017,@AppleSupport iOS 11.1,33392,33389,,
+33392,AppleSupport,FALSE,Wed Nov 01 15:59:31 +0000 2017,@123384 Let's help get this sorted. Please reach out to us via DM and we can go from there together. https://t.co/GDrqU22YpT,,33390,,
+33391,123384,TRUE,Wed Nov 01 06:12:18 +0000 2017,iOS keeps turning my letter “I” to some weird shit @115858 https://t.co/KRqlrbETCC,33389,,Software,Disapproval
+33393,AppleSupport,FALSE,Wed Nov 01 13:05:00 +0000 2017,@123385 We're here to help. Let's take this to DM so we can better assist you. https://t.co/GDrqU22YpT,,33394,,
+33394,123385,TRUE,Wed Nov 01 06:58:08 +0000 2017,"Whats wrong with you @115858? I can't believe that you can't fix that in three iOS 11 public releases
+#ios11 #contacts #apple https://t.co/LhGpKh4zj3",33393,,Software,Blame
+33395,AppleSupport,FALSE,Wed Nov 01 13:04:28 +0000 2017,@123386 Glad to hear it. Let us know if anything else comes up.,33396,33397,,
+33396,123386,TRUE,Wed Nov 01 13:27:36 +0000 2017,@AppleSupport Sure. Thanks for your quick service,,33395,,
+33397,123386,TRUE,Wed Nov 01 06:52:17 +0000 2017,@115858 Thank you for your quick reply. Problem solved automatically next day,33395,33398,,
+33398,123386,TRUE,Thu Oct 26 11:21:41 +0000 2017,Update failed continuously please help @115858 #apple #appleindia https://t.co/1GXRcPyYkX,"33397,33399",,,
+33400,AppleSupport,FALSE,Wed Nov 01 13:03:44 +0000 2017,"@123387 We'd like to help. What device are you using, and which OS version does it have installed?","33401,33402",33403,,
+33401,123370,TRUE,Wed Nov 01 13:24:14 +0000 2017,@AppleSupport @123387  y’all can’t figure out the problem,,33400,Software,Blame
+33402,123387,TRUE,Wed Nov 01 17:06:46 +0000 2017,@AppleSupport iPhone 6s iOS 11,33404,33400,,
+33404,AppleSupport,FALSE,Wed Nov 01 17:42:00 +0000 2017,"@123387 We’d love to help further. To start, please send us a DM. https://t.co/GDrqU22YpT",,33402,,
+33403,123387,TRUE,Wed Nov 01 06:25:16 +0000 2017,"Anyone else? @AppleSupport 
+What’s going on here? https://t.co/FZeaqXgHqn","33405,33400,33406",,,
+33407,AppleSupport,FALSE,Wed Nov 01 13:03:03 +0000 2017,@123388 We'd love to help you with this. Which iOS version did you recently install? Was it iOS 11.1?,33408,33361,,
+33408,123389,TRUE,Wed Nov 01 16:31:44 +0000 2017,@AppleSupport @123388 I hate it !! The entire format changed! When I receive a call I have to say hello 2x no one hears me the first time battery dies quick 😡,33409,33407,Hardware,Blame
+33409,AppleSupport,FALSE,Wed Nov 01 17:20:00 +0000 2017,@123389 We want to help! Please join us in DM to get started troubleshooting. https://t.co/GDrqU22YpT,,33408,,
+33361,123388,TRUE,Wed Nov 01 06:19:55 +0000 2017,"@123379 @115858 Yes, after the update I have to charge it several times a day. Irritating!",33407,33360,Hardware,Disapproval
+33410,AppleSupport,FALSE,Wed Nov 01 13:01:41 +0000 2017,"@123390 We'd like to help. What device are you using, and which OS version does it have installed?",,33411,,
+33411,123390,TRUE,Wed Nov 01 06:24:05 +0000 2017,"So, the letter ‘I’ is broken until further notice? @115858",33410,,Software,No explicit reproach
+33412,AppleSupport,FALSE,Wed Nov 01 13:00:09 +0000 2017,@123391 Allow us to assist. Send us a DM so that we can help you with this. https://t.co/GDrqU22YpT,,33413,,
+33413,123391,TRUE,Wed Nov 01 06:26:46 +0000 2017,@AppleSupport  https://t.co/2vVFr3ZYiK,33412,33414,,
+33414,123391,TRUE,Wed Nov 01 06:26:32 +0000 2017,"@AppleSupport 
+
+Why does this I️ pop up when I type “I”?",33413,,Software,Disapproval
+33415,AppleSupport,FALSE,Wed Nov 01 13:00:07 +0000 2017,@123392 Send us a DM and let us know what version of iOS you're running. We'll go from there. https://t.co/GDrqU22YpT,,33416,,
+33416,123392,TRUE,Wed Nov 01 06:42:06 +0000 2017,@AppleSupport is there some@serious problem in latest iOS upgrade. Many applications are getting disconnected if phine is locked #whtsapp,33415,,Software,Disapproval
+34578,AppleSupport,FALSE,Wed Nov 01 13:29:00 +0000 2017,@123491 Thanks for bringing this to our attention. Can you tell us which iOS version this is occurring on please?,34579,34580,,
+34579,123491,TRUE,Wed Nov 01 14:01:42 +0000 2017,@AppleSupport It has been happening since iOS 11 came out. I hoped that it would be fixed in further updates. I’m using iOS 11.1 now on iPhone 6s.,34581,34578,Software,Disapproval
+34581,123491,TRUE,Wed Nov 01 14:03:55 +0000 2017,"@AppleSupport Basically for a chat to be opened from call log, the message app should be opened/running in background. Otherwise, it takes twice.",34582,34579,Quality,Disapproval
+34582,AppleSupport,FALSE,Wed Nov 01 14:08:33 +0000 2017,@123491 We'd like to take a closer look at what's happening. Send us a DM and we'll meet up with you there. https://t.co/GDrqU22YpT,,34581,,
+34580,123491,TRUE,Wed Nov 01 09:04:33 +0000 2017,@115858 @AppleSupport @1542 So one has to go back to call log. Click that message icon again and then a chat for that particular number opens up.,34578,34583,,
+34583,123491,TRUE,Wed Nov 01 09:03:47 +0000 2017,"@115858 @AppleSupport @1542
+Bug Alert! Upon selecting message option from call log only opens up msg app but not the chat for that num",34580,,Software,Disapproval
+34584,AppleSupport,FALSE,Wed Nov 01 13:29:00 +0000 2017,@123492 We'd like to help. Please confirm the iTunes version number you have installed now to get started.,34585,34586,,
+34585,123492,TRUE,Wed Nov 01 14:04:03 +0000 2017,@AppleSupport 12.7.1.14,34587,34584,,
+34587,AppleSupport,FALSE,Wed Nov 01 14:07:31 +0000 2017,@123492 Great. Thanks for grabbing that for us. Let's move our conversation into DM so we can try a few steps to help out. https://t.co/GDrqU22YpT,,34585,,
+34586,123492,TRUE,Wed Nov 01 09:18:57 +0000 2017,@applesupport The latest version of iTunes for Windows keeps asking for my password and sometimes gets stuck in a loop.,34584,,Software,Disapproval
+34588,AppleSupport,FALSE,Wed Nov 01 13:28:03 +0000 2017,@123493 Send us a DM and let us know what version of iOS 11 you're running. We'll go from there. https://t.co/GDrqU22YpT,,34589,,
+34589,123493,TRUE,Wed Nov 01 08:52:54 +0000 2017,"After iPhone update, my battery dies quicker than it charges when using my sleep/alarm app. On 1% when my alarm woke me 😮😡 @AppleSupport",34588,,Hardware,Blame
+34590,AppleSupport,FALSE,Wed Nov 01 13:28:00 +0000 2017,"@123494 We've got your back. Have you recently seen a prompt for a carrier settings update? If not, lets check: https://t.co/PZZtxS6sbQ","34591,34592",34593,,
+34591,123494,TRUE,Thu Nov 02 04:25:34 +0000 2017,"@AppleSupport Nope, no updates so far. I’ve never checked for carrier update this frequent since I used an iPhone.",,34590,,
+34592,123494,TRUE,Thu Nov 02 04:26:53 +0000 2017,"@AppleSupport I managed to get LTE last night, spent some time until the connection was fast. Thought the issue solved by itself, but it happened again.",34594,34590,,
+34594,AppleSupport,FALSE,Thu Nov 02 13:11:56 +0000 2017,@123494 Got it. Let's go ahead and meet in DM and we'll continue this from there. https://t.co/GDrqU22YpT,,34592,,
+34593,123494,TRUE,Wed Nov 01 08:02:45 +0000 2017,@2154 @AppleSupport,34590,34595,,
+34595,123494,TRUE,Wed Nov 01 08:02:26 +0000 2017,"iOS 11.1 update still can’t solve LTE connectivity issue. When I switch LTE off, I can get 3G. https://t.co/h1U8aYns42",34593,,Software,Blame
+34596,AppleSupport,FALSE,Wed Nov 01 13:27:32 +0000 2017,@123495 We offer support via Twitter in English. Contact us for help in your preferred language here: https://t.co/IBIY3vMgPj,34597,34598,,
+34597,123495,TRUE,Wed Nov 01 13:28:01 +0000 2017,@AppleSupport iMessage stopped working and won’t activate anymore—is that a problem on your side?,"34599,34600",34596,Software,Disapproval
+34599,AppleSupport,FALSE,Wed Nov 01 13:51:00 +0000 2017,"@123495 We're not showing any issues on our end: https://t.co/7NVrDovSd8
+
+Has it been over 24 hours since you tried activating?",34601,34597,,
+34601,123495,TRUE,Wed Nov 01 14:03:34 +0000 2017,"@AppleSupport I don’t think so—it did work this morning, has been deactivated for whatever reason, and now it won’t activate… 🤔",34602,34599,Quality,No explicit reproach
+34602,AppleSupport,FALSE,Wed Nov 01 14:14:30 +0000 2017,@123495 Thank you for providing us with that information. Let's look further into this issue. Please DM us the device you are using. https://t.co/GDrqU22YpT,,34601,,
+34600,123496,TRUE,Wed Nov 01 17:15:06 +0000 2017,@123495 @AppleSupport Nachrichten werden bei mir auch nicht mehr zugestellt,34603,34597,,
+34603,AppleSupport,FALSE,Wed Nov 01 17:58:01 +0000 2017,@123496 We offer support via Twitter in English. Contact us for help in your preferred language here: https://t.co/IBIY3vMgPj,34604,34600,,
+34604,123497,TRUE,Wed Nov 01 19:07:57 +0000 2017,@AppleSupport How can i solve this problem? https://t.co/GGrwhAf4yr,34605,34603,,
+34605,AppleSupport,FALSE,Wed Nov 01 19:39:00 +0000 2017,@123497 Let's have a look at this. Please DM us here: https://t.co/GDrqU22YpT,,34604,,
+34598,123495,TRUE,Wed Nov 01 09:59:00 +0000 2017,iMessage-Aktivierung schlägt mal wieder fehl… @1652 @AppleSupport,"34596,34606",,,
+34607,AppleSupport,FALSE,Wed Nov 01 13:27:31 +0000 2017,@123498 Let's look into your options together. Let us know in DM a bit more about what you're wanting to do. https://t.co/GDrqU22YpT,,34608,,
+34608,123498,TRUE,Wed Nov 01 08:49:41 +0000 2017,@AppleSupport Is there any possibility to combine two Apple-IDs?,34607,,,
+34609,AppleSupport,FALSE,Wed Nov 01 13:26:11 +0000 2017,@123499 Thanks for reaching out. DM the specific issue you are seeing with Messages to get started. https://t.co/GDrqU22YpT,,34610,,
+34610,123499,TRUE,Wed Nov 01 09:03:43 +0000 2017,"Oh great, iMessage not working after the latest iOS update. 😐 @AppleSupport","34611,34612,34609",,Software,No explicit reproach
+34613,AppleSupport,FALSE,Wed Nov 01 13:26:08 +0000 2017,@123500 Let's work together in DM to investigate what's going on with your Time Machine. https://t.co/GDrqU22YpT,,34614,,
+34614,123500,TRUE,Wed Nov 01 09:21:21 +0000 2017,Hi @AppleSupport ! #TimeMachine still not working with #HighSierra update,34613,,Software,Disapproval
+34615,AppleSupport,FALSE,Wed Nov 01 13:26:00 +0000 2017,@123501 We want to help get your iPhone working properly. Which exact iOS version and iPhone are you using?,,34616,,
+34616,123501,TRUE,Wed Nov 01 08:33:36 +0000 2017,@115858 @AppleSupport @1456 his new ios 11.0  I have to restart my phone at least four times a day because it is blocked by everything,34615,,Quality,Blame
+34617,AppleSupport,FALSE,Wed Nov 01 13:26:00 +0000 2017,@123502 We'd like to know more about what you're seeing. DM us with what type of Apple Watch you're using. https://t.co/GDrqU22YpT,,34618,,
+34618,123502,TRUE,Wed Nov 01 09:13:07 +0000 2017,Hmm… @AppleSupport doubt Ill be able to close the Move ring 25770 times in november. https://t.co/Fj0ghd2UnW,34617,,Service,No explicit reproach
+34619,AppleSupport,FALSE,Wed Nov 01 13:26:00 +0000 2017,@123503 Let's get you in touch with our Apple TV experts so they can assist further. Reach out here: https://t.co/IBIY3vMgPj,,34620,,
+34620,123503,TRUE,Wed Nov 01 09:27:07 +0000 2017,"When searching fot ""GOT"" Apple TV app shows Cmore but not @1561 Nordic, even tho I only have HBO installed. @AppleSupport",34619,,Software,Disapproval
+34621,AppleSupport,FALSE,Wed Nov 01 13:25:32 +0000 2017,@123504 We'd like to help. Could you Direct Message us and tell us what iOS version you're on currently? https://t.co/GDrqU22YpT,,34622,,
+34622,123504,TRUE,Wed Nov 01 09:22:24 +0000 2017,@AppleSupport @115858 After iOS11 the battery is draining very fast. Request you to look into it.,34621,,Hardware,Disapproval
+34623,AppleSupport,FALSE,Wed Nov 01 13:25:32 +0000 2017,@123505 Great question! Our account security team is best suited to help you. You can reach them directly here:  https://t.co/UJm15vmMM2,,34624,,
+34624,123505,TRUE,Wed Nov 01 08:53:39 +0000 2017,"@AppleSupport Is there a way to merge two AppleID’s, so I can use all bought items in one ID and delete the other?",34623,,Service,No explicit reproach
+34625,AppleSupport,FALSE,Wed Nov 01 13:25:32 +0000 2017,@123506 We'd like to help you with this. Are you using the charging cable that came with your iPhone? Have you tried another cable?,34626,34627,,
+34626,123506,TRUE,Wed Nov 01 13:27:11 +0000 2017,@AppleSupport Thanks for your response it’s happened a few times now since the new iOS update - I have now unplugged,"34628,34629",34625,,
+34628,AppleSupport,FALSE,Wed Nov 01 13:47:29 +0000 2017,"@123506 If this issue reappears, we'd like you to notice how you're charging and if the behavior changes if you switch cables.",34630,34626,,
+34630,123506,TRUE,Wed Nov 01 13:48:04 +0000 2017,@AppleSupport Will do thanks 👍,34631,34628,,
+34631,AppleSupport,FALSE,Wed Nov 01 13:53:00 +0000 2017,@123506 You're welcome. Have a great rest of your day.,,34630,,
+34629,123507,TRUE,Wed Nov 01 13:44:20 +0000 2017,@123506 @AppleSupport I think it’s about time Apple admit that iOS 11 has an inherent battery related issue!,,34626,Quality,No explicit reproach
+34627,123506,TRUE,Wed Nov 01 09:04:16 +0000 2017,@AppleSupport charging my phone but it’s reducing the battery charge?? Help?!! https://t.co/Ssnoh9ayXN,34625,,,
+34632,AppleSupport,FALSE,Wed Nov 01 13:24:35 +0000 2017,@123508 We'd be happy to look into this with you.  Please reach out to us via DM and we'll get started. https://t.co/GDrqU22YpT,,34633,,
+34633,123508,TRUE,Wed Nov 01 08:43:42 +0000 2017,@AppleSupport This will stay at this time throughout the whole song so I have no idea how long is left https://t.co/GO0UL7STCz,34632,34634,,
+34634,123508,TRUE,Wed Nov 01 08:40:48 +0000 2017,@AppleSupport How can you release something with so many bugs?! Was it even tested?,"34633,34635",34636,,
+34636,AppleSupport,FALSE,Sat Oct 28 00:00:00 +0000 2017,@123508 Keeping your software up to date is one of the most important things you can do to maintain your Apple product's security.,34634,34637,,
+34637,123508,TRUE,Fri Oct 27 22:33:31 +0000 2017,@AppleSupport is there a way I can uninstall iOS 11 and go back to 10?,"34636,34638",,Quality,Disapproval
+34639,AppleSupport,FALSE,Wed Nov 01 13:24:00 +0000 2017,@123509 Hi. We're here for you. DM us and tell us the exact version of iOS you're running. We'll go from there. https://t.co/GDrqU22YpT,,34640,,
+34640,123509,TRUE,Wed Nov 01 09:19:22 +0000 2017,@115858 Now my rear camera is not working… and my phone needs to cool down apparently even tho it feels kool to me… 😠 @115858 @AppleSupport,34639,34641,Hardware,Blame
+34641,123509,TRUE,Wed Nov 01 01:09:23 +0000 2017,Now my flash light won’t work and my Touch ID is being temperamental… sort it out @115858 https://t.co/uwh1UM9f3S,34640,,,
+34642,AppleSupport,FALSE,Wed Nov 01 13:23:35 +0000 2017,@123510 Thanks for reaching out. DM which iPhone and specific iOS version you are using to get started. https://t.co/GDrqU22YpT,,34643,,
+34643,123510,TRUE,Wed Nov 01 09:00:44 +0000 2017,"Ffs @115858 Ever since I did the update my I phone everyting is moving slow like a man on ketamine 
+Sort it out will ya",34642,,Quality,Disapproval
+34644,AppleSupport,FALSE,Wed Nov 01 13:22:09 +0000 2017,@123511 We're happy to help. What version of iOS are you currently running? Find that in Settings &gt; General &gt; About.,34645,34646,,
+34645,123511,TRUE,Wed Nov 01 13:36:34 +0000 2017,@AppleSupport It's 10.3.3. Although I'm convinced it's a screen issue rather than a software one.,34647,34644,Hardware,Disapproval
+34647,AppleSupport,FALSE,Wed Nov 01 13:41:01 +0000 2017,@123511 Send us a DM and let us know your country. We'll take a closer look together. https://t.co/GDrqU22YpT,,34645,,
+34646,123511,TRUE,Wed Nov 01 08:13:43 +0000 2017,My 6 month old IPhone 6 touch screen is unresponsive. @AppleSupport please help!,34644,,Hardware,Disapproval
+34648,AppleSupport,FALSE,Wed Nov 01 13:22:00 +0000 2017,@123512 Happy to help you with this. Can you tell us which iOS and watchOS version you are currently using please?,34649,34650,,
+34649,123512,TRUE,Wed Nov 01 17:23:37 +0000 2017,@AppleSupport The latest update from yesterday,34651,34648,,
+34651,AppleSupport,FALSE,Wed Nov 01 17:55:55 +0000 2017,@123512 DM us using the link below. We'll look into things from there. https://t.co/GDrqU22YpT,,34649,,
+34650,123512,TRUE,Wed Nov 01 08:07:02 +0000 2017,@AppleSupport why on my Apple Watch series 3 when I start the activity tracker on stair stepper it shows 0 total and active calories?,34648,,Quality,Disapproval
+34652,AppleSupport,FALSE,Wed Nov 01 13:21:50 +0000 2017,"@123513 Since our Twitter support is available in English, get help at https://t.co/IBIY3vMgPj or join https://t.co/pvaOFfPbjt",,34653,,
+34653,123513,TRUE,Wed Nov 01 09:05:54 +0000 2017,Alguém sentiu um consumo maior com o novo IOS ou a @AppleSupport está de sacanagem comigo???,34652,,,
+34654,AppleSupport,FALSE,Wed Nov 01 13:21:49 +0000 2017,"@123514 We'd be happy to look into what's going on with that award not showing up. To start, can you tell us which device you're using?",34655,34656,,
+34655,123514,TRUE,Wed Nov 01 13:49:55 +0000 2017,@AppleSupport Thanks for getting back to me. 38mm Watch S2 and iPhone SE both have the latest updates.,34657,34654,,
+34657,AppleSupport,FALSE,Wed Nov 01 13:52:36 +0000 2017,"@123514 Got it. Send us a DM with the country you're currently located in, and we'll continue from there. https://t.co/GDrqU22YpT",,34655,,
+34656,123514,TRUE,Wed Nov 01 08:45:54 +0000 2017,Hey @115858 where’s my October Challenge award? Challenged to burn 42813 cals &amp; I worked my butt off to burn 43081 but no badge.,34654,,Service,Disapproval
+34658,AppleSupport,FALSE,Wed Nov 01 13:21:29 +0000 2017,@123515 We'd be happy to look into what's going on. Which device and iOS version are you using?,34659,9217,,
+34659,123515,TRUE,Wed Nov 01 23:24:09 +0000 2017,@AppleSupport I am using Iphone 7 and iOS 11.1,34660,34658,,
+34660,AppleSupport,FALSE,Thu Nov 02 00:06:28 +0000 2017,"@123515 DM us your country, and we'll continue working there. https://t.co/GDrqU22YpT",,34659,,
+9217,123515,TRUE,Wed Nov 01 07:09:14 +0000 2017,"@AppleSupport I thought this update would fix the problem with appstore/itunes payments. I cant open some apps , i cant update any and i cant download any",34658,9200,Software,Disapproval
+34661,AppleSupport,FALSE,Wed Nov 01 13:21:00 +0000 2017,@123516 Our pleasure! Let us know if you have further questions &amp; we'll be glad to help.,,34662,,
+34662,123516,TRUE,Wed Nov 01 08:53:42 +0000 2017,"Thanks @AppleSupport, for following up on the camera issue. It is highly appreciated. Hope you will continue to support in the same way.",34661,,Hardware,Disapproval
+34663,AppleSupport,FALSE,Wed Nov 01 13:20:34 +0000 2017,@123517 DM the country or region where you are currently located to continue. https://t.co/GDrqU22YpT,,34664,,
+34664,123517,TRUE,Wed Nov 01 08:11:57 +0000 2017,@AppleSupport Hi Apple Support. Have updated to the latest iOS but no luck with battery :(,34663,34665,Hardware,No explicit reproach
+34665,AppleSupport,FALSE,Tue Oct 31 18:41:32 +0000 2017,"@123517 You're very welcome. The first step to resolving this issue, would be to update the iOS 11.1. https://t.co/80YRnjDFDk",34664,34666,,
+34666,123517,TRUE,Tue Oct 31 18:26:23 +0000 2017,@AppleSupport Thank you! I’m on 11.0.1,34665,34667,,
+34667,123517,TRUE,Tue Oct 31 18:13:10 +0000 2017,@AppleSupport - iPhone 6S Plus suddenly losing battery life since yesterday - % goes down by the second. Any ideas on what it might be?,"34668,34666",,Quality,Disapproval
+34669,AppleSupport,FALSE,Wed Nov 01 13:19:31 +0000 2017,@123518 We'd be happy to help with some battery tips. Let's start with the maximizing tips found here: https://t.co/TpjqFp3jxD,,34670,,
+34670,123518,TRUE,Wed Nov 01 08:07:29 +0000 2017,@AppleSupport my iphones battery drains quickly. any tips. it might just be old though,34669,,Hardware,Disapproval
+34671,AppleSupport,FALSE,Wed Nov 01 13:18:18 +0000 2017,@123519 We want to help. Which iOS version is installed? You'll find that from Settings &gt; General &gt; About.,34672,34673,,
+34672,123519,TRUE,Wed Nov 01 16:48:36 +0000 2017,@AppleSupport 11.1,34674,34671,,
+34674,AppleSupport,FALSE,Wed Nov 01 17:24:28 +0000 2017,@123519 DM us using the link below. We'll look into things from there. https://t.co/GDrqU2kzhr,,34672,,
+34673,123519,TRUE,Wed Nov 01 08:03:53 +0000 2017,@115858 wtf going on bro I’m still seeing boxes with question marks and I️ updated my phone 🙄🤦🏾‍♀️,34671,,Software,Disapproval
+34675,AppleSupport,FALSE,Wed Nov 01 13:18:00 +0000 2017,"@120401 When you have a moment, please send us over a DM. We're happy to work together with you on this. https://t.co/GDrqU22YpT","34676,34677",34678,,
+34676,120401,TRUE,Thu Nov 02 10:44:06 +0000 2017,@AppleSupport So I schedule a call with support. The lady I get on the phone downplays the issue and hangs up on me. Apple support at it’s best?! #fail,,34675,Service,Accusation
+34677,120401,TRUE,Thu Nov 02 10:59:06 +0000 2017,"@AppleSupport btw. when I schedule a call based on a case# you started, it’s pretty odd that the person doesn’t know what the issue is. #fail",,34675,,
+34678,120401,TRUE,Wed Nov 01 06:56:29 +0000 2017,@AppleSupport after update to 10.13.1 Lacie is down again after a night of extreme and unprovoced disk access resulting in overheating! 2/2,34675,,Quality,Blame
+34679,AppleSupport,FALSE,Wed Nov 01 13:17:01 +0000 2017,@123520 We offer support via Twitter in English. Contact us for help in your preferred language here: https://t.co/IBIY3vMgPj,34680,34681,,
+34680,123520,TRUE,Sat Nov 11 10:48:08 +0000 2017,@AppleSupport How can I connect an external microphone to diphone 6S to optimize the sound with video?,34682,34679,Hardware,No explicit reproach
+34682,AppleSupport,FALSE,Sat Nov 11 16:44:25 +0000 2017,@123520 We'll be happy to provide you with some information on this. Reach out to us via DM and we'll continue with you there. https://t.co/GDrqU22YpT,,34680,,
+34681,123520,TRUE,Wed Nov 01 08:44:30 +0000 2017,@AppleSupport Hoe kan ik de externe microfooningang van mijn iPhone 6S blijven gebruiken voor een professionele microfoon?,34679,,,
+34683,AppleSupport,FALSE,Wed Nov 01 13:17:01 +0000 2017,"@123521 We want to look into what's going on with your TouchID. To start, which device and iOS version are you using?",34684,34685,,
+34684,123521,TRUE,Wed Nov 01 13:20:13 +0000 2017,"@AppleSupport Iphone 6S, IOS 11.0.3",34686,34683,,
+34686,AppleSupport,FALSE,Wed Nov 01 13:41:58 +0000 2017,@123521 Can you tell us a bit more about what's going on with your TouchID?,34687,34684,,
+34687,123521,TRUE,Wed Nov 01 13:56:31 +0000 2017,"@AppleSupport Won’t unlock, when I try re-add my finger I get this. Have to manually unlock https://t.co/6CnhnZWyi7",34688,34686,Software,Disapproval
+34688,AppleSupport,FALSE,Wed Nov 01 14:00:07 +0000 2017,"@123521 DM us your country, and we'll continue working there. https://t.co/GDrqU22YpT",,34687,,
+34685,123521,TRUE,Wed Nov 01 07:40:39 +0000 2017,Top 5 things I regret doing in MY LiFE is updating my IOS. Now my Touch ID doesn’t work! Tf @AppleSupport,34683,,Software,Disapproval
+34689,AppleSupport,FALSE,Wed Nov 01 13:17:00 +0000 2017,"@123522 We'll make sure to get this straightened out. DM us, and we'll see you there. https://t.co/GDrqU22YpT",,34690,,
+34690,123522,TRUE,Wed Nov 01 08:04:12 +0000 2017,"@AppleSupport @115858 bitch!! Stop changing the letter “I” to that dumb ass shit. I’m sick of it, hoe!!",34689,,Software,Disapproval
+34691,AppleSupport,FALSE,Wed Nov 01 13:16:30 +0000 2017,@123523 Let's explore this in more details. Which device is exact iOS version are you using? When are you receiving this error?,,9221,,
+9221,123523,TRUE,Wed Nov 01 08:23:38 +0000 2017,@AppleSupport When will fix the problem with activation (error 0xE8000013)? Or your phones are now disposable?,"34691,34692",9200,,
+34693,AppleSupport,FALSE,Wed Nov 01 13:16:26 +0000 2017,@123524 Our Apple Apps team would be best equipped to help with this. You can reach out to them here:  https://t.co/IBIY3vMgPj,,34694,,
+34694,123524,TRUE,Wed Nov 01 07:55:47 +0000 2017,@115858 can y’all update the iMovie app. Keeps crashing on me,34693,,Software,Blame
+34695,AppleSupport,FALSE,Wed Nov 01 13:16:00 +0000 2017,@123525 You most certainly can. Check out this helpful article about how to turn off auto-brightness:https://t.co/bkqEVCrK2l,34696,34697,,
+34696,123525,TRUE,Wed Nov 01 13:20:13 +0000 2017,@AppleSupport Thanks a lot,34698,34695,,
+34698,AppleSupport,FALSE,Wed Nov 01 13:40:00 +0000 2017,"@123525 You are welcome. If you have any questions in the future, please reach back out to us.",,34696,,
+34697,123525,TRUE,Wed Nov 01 06:28:45 +0000 2017,@AppleSupport are you able to turn off the automatic brightness on this iOS update?,34695,,Software,No explicit reproach
+34699,AppleSupport,FALSE,Wed Nov 01 13:16:00 +0000 2017,@123526 We can help with this. Are you on the latest iOS 11.1? DM us your reply to continue https://t.co/GDrqU22YpT,,34700,,
+34700,123526,TRUE,Wed Nov 01 08:08:10 +0000 2017,"@AppleSupport iPhone 7 Plus camera doesn't focus anymore when in Photo, Square mode since upgrading to iOS 11.",34699,,Hardware,Disapproval
+34701,AppleSupport,FALSE,Wed Nov 01 13:15:33 +0000 2017,@123527 Our Online Store team is best suited to help you with your order. You can reach them here:  https://t.co/8yjRd1Xo0i,34702,34703,,
+34702,123527,TRUE,Wed Nov 01 13:33:36 +0000 2017,@AppleSupport Thanks. I’ve been exploring that option. I’ll no longer tag your handle. Please consider the matter closed from the Twitter Support angle.,,34701,,
+34703,123527,TRUE,Wed Nov 01 07:55:15 +0000 2017,@115858 My Q was: How was the delivery date in the cart 2 wks earlier than what’s on my receipt? #ServiceRecovery #SupplyChain #1standlastpreorder,34701,34704,Packaging,Disapproval
+34704,123527,TRUE,Wed Nov 01 07:47:17 +0000 2017,@115858 Good news...fished for a path to a live person...Specialist left me a msg. She sounded nice. But errr...um...how does this address my issue? https://t.co/BjAHHeHGpL,34703,34705,,
+34705,123527,TRUE,Sat Oct 28 21:28:45 +0000 2017,Anyone else secure the 11/3 launch date on their #iPhoneX order only to receive a receipt from @115858 w/ a 3-4 week away delivery date? 😱😩😤😪,34704,,Packaging,Disapproval
+34706,AppleSupport,FALSE,Wed Nov 01 13:15:00 +0000 2017,@123528 We'd be happy to look into what's going on. Do you know if you have a recent backup from before those Notes went missing?,34707,34708,,
+34707,123528,TRUE,Wed Nov 01 22:36:24 +0000 2017,@AppleSupport there is one from a little while back that would have most of the notes data,34709,34706,Software,Disapproval
+34709,AppleSupport,FALSE,Wed Nov 01 23:14:50 +0000 2017,@123528 Restoring a backup with that data would be the only way to recover that data. You can see how here: https://t.co/OZqPAHfBRU,,34707,,
+34708,123528,TRUE,Wed Nov 01 08:01:47 +0000 2017,"@AppleSupport my iPhone 6 has deleted all my notes.  Not using email, not using cloud.  Didn't delete them.  How do I get them back?",34706,,Software,No explicit reproach
+35208,AppleSupport,FALSE,Wed Nov 01 13:44:00 +0000 2017,@123667 You're in the right place. Let's meet up via DM so we can dig in to this in greater detail. https://t.co/GDrqU22YpT,,35209,,
+35209,123667,TRUE,Wed Nov 01 13:37:22 +0000 2017,"I don’t know if it’s either my #iPhone 6 or The new #iOS update I installed yesterday but, my battery had been draining out! #Apple @115858",35208,,Hardware,Disapproval
+35210,AppleSupport,FALSE,Wed Nov 01 13:43:25 +0000 2017,@123668 That should not be happening. Let us help. DM us more details about this. https://t.co/GDrqU22YpT,,35211,,
+35211,123668,TRUE,Wed Nov 01 13:30:49 +0000 2017,"@AppleSupport why is the new update savaging my battery please, 100% to 1% in the space of an hour, get ya shit together",35210,,Software,Blame
+35212,AppleSupport,FALSE,Wed Nov 01 13:43:25 +0000 2017,@123669 You'll find more info on compatibilty with your AIrPods at the following link: https://t.co/Kd8IAdG7nA,,35213,,
+35213,123669,TRUE,Wed Nov 01 10:08:24 +0000 2017,@AppleSupport Hola/Hello! I can use the AirPods witch Bluetooth audio transmisor? Any model? This no... https://t.co/ULMExUlaoX,35212,,Design,No explicit reproach
+35214,AppleSupport,FALSE,Wed Nov 01 13:43:25 +0000 2017,"@123670 We're more than happy to take a look. DM us with more details, and we'll pick back up there. https://t.co/GDrqU22YpT",,35215,,
+35215,123670,TRUE,Wed Nov 01 13:22:33 +0000 2017,@AppleSupport Installed ios11.1 and now my phone doesn’t recognize capital I’s,35214,,Software,Disapproval
+35216,AppleSupport,FALSE,Wed Nov 01 13:43:25 +0000 2017,@123671 We'd like to look into this with you. Can you tell us which device and OS version you're using?,35217,35218,,
+35217,123671,TRUE,Wed Nov 01 13:44:07 +0000 2017,@AppleSupport 7 Plus and most recent,35219,35216,,
+35219,AppleSupport,FALSE,Wed Nov 01 13:51:32 +0000 2017,@123671 Thank you. Please send us a DM and tell us the specific version number you see under Settings &gt; General &gt; About &gt; Version. https://t.co/GDrqU22YpT,,35217,,
+35218,123671,TRUE,Wed Nov 01 13:38:20 +0000 2017,Is my iPhone the only one doing this ?  @115858 @AppleSupport https://t.co/vbjmrw7IaE,"35216,35220,35221",,,
+35222,AppleSupport,FALSE,Wed Nov 01 13:43:00 +0000 2017,"@123672 You're right, that email is not from us. This link will help identify phishing and how to report it: https://t.co/LNMCdqt6fD",,35223,,
+35223,123672,TRUE,Wed Nov 01 13:19:41 +0000 2017,"#phishing 
+Fake, fake, fake.
+This adress is trying to take my @115858 account
+‼️Check adress mail sender https://t.co/6ifjy91pM7",35222,,Software,Accusation
+35224,AppleSupport,FALSE,Wed Nov 01 13:42:28 +0000 2017,@123673 We'd like to assist you with your iPad too. Join us in DM at the link below to get started. https://t.co/GDrqU22YpT,,35225,,
+35225,123673,TRUE,Wed Nov 01 13:34:20 +0000 2017,@123674 @115858 I’m also having issues with my iPad. The battery has suddenly decided to lose 75% from a full charge,35224,35226,Hardware,Disapproval
+35226,123674,TRUE,Wed Nov 01 09:04:13 +0000 2017,The amount of issues with my iPhone now since update is a joke. @115858 clearly making old handsets obsolete on purpose.,"35227,35228,35225",,,
+35229,AppleSupport,FALSE,Wed Nov 01 13:42:28 +0000 2017,"@123675 So we have a good starting place, can you tell us which device and OS version you're using?",35230,35231,,
+35230,123675,TRUE,Wed Nov 01 13:43:17 +0000 2017,@AppleSupport I phone 6s and iOS 11,35232,35229,,
+35232,AppleSupport,FALSE,Wed Nov 01 13:58:32 +0000 2017,@123675 Which iOS 11 version are you running? You can check by going to Settings &gt; General &gt; About &gt; Version.,,35230,,
+35231,123675,TRUE,Wed Nov 01 13:37:22 +0000 2017,@AppleSupport So I have to shut my phone down then turn it back on to get it back and it just keeps happening,35229,35233,Software,Disapproval
+35233,123675,TRUE,Wed Nov 01 13:36:47 +0000 2017,@AppleSupport Ye every now and then my keyboard keeps disappearing and doesn’t come back up can you help please?,35231,35234,Design,No explicit reproach
+35234,AppleSupport,FALSE,Wed Nov 01 13:36:00 +0000 2017,@123675 We'd be happy to see how we can help. What's going on?,35233,35235,,
+35235,123675,TRUE,Wed Nov 01 13:09:15 +0000 2017,@AppleSupport can you help me yo you literally replying to everyone else except me 👋🏼 https://t.co/AG3KoDLJ7e,35234,,,
+35236,AppleSupport,FALSE,Wed Nov 01 13:40:27 +0000 2017,@118188 Thanks for reaching out to us. We are always happy to help. Is this the only playlist that this happens with?,35237,35238,,
+35237,118188,TRUE,Wed Nov 01 14:22:43 +0000 2017,"@AppleSupport the thumbnail is re-fetched every time, and if you keep going from playlist#1 to playlist#2 to playlist#1 to playlist#2 it'll always refetch https://t.co/jB31IVu5pD",35239,35236,,
+35239,AppleSupport,FALSE,Wed Nov 01 15:08:32 +0000 2017,@118188 Thanks for following up. Send us a DM so we can talk about this with you there. https://t.co/GDrqU22YpT,,35237,,
+35238,118188,TRUE,Wed Nov 01 13:17:52 +0000 2017,hey @AppleSupport why does @115948 keep re-fetching the thumbnail when it obviously hasn't changed? #appleQA #ChiefQA #Apple https://t.co/Ipj2L9H8CJ,35236,,Design,No explicit reproach
+35240,AppleSupport,FALSE,Wed Nov 01 13:40:00 +0000 2017,@123676 Thanks for reaching out. DM which iPhone and specific iOS version you are using to get started. https://t.co/GDrqU22YpT,,35241,,
+35241,123676,TRUE,Wed Nov 01 13:22:14 +0000 2017,For those that have been wondering. @AppleSupport why are y’all punishing us for using pronouns!? https://t.co/rwpj6LqUce,35240,,Design,No explicit reproach
+35242,AppleSupport,FALSE,Wed Nov 01 13:39:44 +0000 2017,"@123677 If you're still having troubles, be sure to follow up with our team that helps with GarageBand here:https://t.co/IBIY3vMgPj",,35243,,
+35243,123677,TRUE,Wed Nov 01 09:29:06 +0000 2017,@AppleSupport @123678 @AppleSupport oh dear @123678 still not co-oping with iCloud in ios11.1 really really poor show. #garageband,"35242,35244",35245,Software,Disapproval
+35245,123677,TRUE,Wed Nov 01 09:28:12 +0000 2017,@AppleSupport oh dear @123678 still not co-oping with iCloud in ios11.1 really really poor show.,35243,,,
+35246,AppleSupport,FALSE,Wed Nov 01 13:39:42 +0000 2017,"@123679 We're here to help. To start, what device model and software version are you currently using?",,35247,,
+35247,123679,TRUE,Wed Nov 01 10:13:13 +0000 2017,"@AppleSupport @115858 guys, I miss Steve. What the hell is this? https://t.co/Tv5HmkrUrb",35246,,,
+35248,AppleSupport,FALSE,Wed Nov 01 13:39:42 +0000 2017,@123680 We're here to help. DM us and tell us the device you have and the exact version of iOS you're running. https://t.co/GDrqU22YpT,35249,35250,,
+35249,123681,TRUE,Wed Nov 01 14:56:59 +0000 2017,@AppleSupport @123680 help me too lol,,35248,,
+35250,123680,TRUE,Wed Nov 01 13:29:04 +0000 2017,"Everytime I type the letter ""I"" this pops up. #PleaseFixThis @115858 https://t.co/bhB5snCHXr","35248,35251",,Software,Disapproval
+35252,AppleSupport,FALSE,Wed Nov 01 13:39:12 +0000 2017,"@123682 There's an update to 11.1 now, let's go ahead and do that now: https://t.co/80YRnjDFDk",,35253,,
+35253,123682,TRUE,Wed Nov 01 09:34:20 +0000 2017,@AppleSupport My battery life is a drama for me I work and it turns to 100% yo 80% in five minutes (ios11.0.3) 😫😫😫 Help plz 😰,35252,,Hardware,Disapproval
+35254,AppleSupport,FALSE,Wed Nov 01 13:39:00 +0000 2017,@123683 DM the country or region where you are currently located to continue. https://t.co/GDrqU22YpT,,35255,,
+35255,123683,TRUE,Wed Nov 01 13:19:22 +0000 2017,"@AppleSupport Yes, I able to :)",35254,35256,,
+35256,AppleSupport,FALSE,Tue Oct 31 14:38:31 +0000 2017,@123683 Are you able to connect when using Wi-Fi? Are you able to make and take calls?,35255,35257,,
+35257,123683,TRUE,Tue Oct 31 14:05:21 +0000 2017,"@AppleSupport If I open Safari, for example, a message appears which says that there is no internet connection.",35256,35258,Software,Disapproval
+35258,AppleSupport,FALSE,Tue Oct 31 13:49:00 +0000 2017,@123683 We can help you. Could you tell us what happens when you try to connect to the Internet? Do you get an error message?,35257,35259,,
+35259,123683,TRUE,Tue Oct 31 11:49:26 +0000 2017,"@AppleSupport Hi! Although I have full coverage, even with LTE, on my iPhone, I can’t connect to the internet. Can you help me?",35258,,Hardware,Disapproval
+35260,AppleSupport,FALSE,Wed Nov 01 13:38:52 +0000 2017,"@123684 Hey there! Depending on your bank, it can take 3-5 business days to reflect in your account. We hope this helps.",35261,35262,,
+35261,123684,TRUE,Wed Nov 01 13:50:42 +0000 2017,@AppleSupport Thank you for letting me know.,35263,35260,,
